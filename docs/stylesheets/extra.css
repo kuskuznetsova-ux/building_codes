@@ -93,3 +93,11 @@
 .lang-switch a { color: #fff; opacity: .65; padding: .25rem .5rem; border-radius: .3rem; text-decoration: none; }
 .lang-switch a.active { opacity: 1; background: rgba(255,255,255,.22); }
 .lang-switch a:hover { opacity: 1; }
+
+/* Серые плашки во всех ячейках данных матриц (не только с «Далее»): ячейки отделяются друг от друга */
+.matrix.fire table:not([class]) td:not(:first-child),
+.matrix.eu table:not([class]) td:not(:first-child) { background: var(--md-code-bg-color); border-radius: .45rem; vertical-align: top; padding: .6em .7em; transition: background .15s; }
+.matrix.fire table:not([class]) td:not(:first-child):hover,
+.matrix.eu table:not([class]) td:not(:first-child):hover { background: var(--md-accent-fg-color--transparent); }
+.matrix.fire table:not([class]) td:not(:first-child):has(a.more),
+.matrix.eu table:not([class]) td:not(:first-child):has(a.more) { padding-bottom: 2.3em; }
