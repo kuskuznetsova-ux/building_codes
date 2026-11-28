@@ -53,6 +53,7 @@ def pick(items, today=None, index=None):
 
 def format_example(ex, en=None, scale=1.0):
     esc = lambda s: html.escape(s, quote=False)
+    ge_map = (en or {}).get("_ge", {})
     en = (en or {}).get(ex["id"], {})
     n = lambda k: int(k * scale)
     lines = [f"<b>Норма дня · {esc(ex['topic'])}</b>", ""]
@@ -75,7 +76,7 @@ def format_example(ex, en=None, scale=1.0):
             if key == "ae":
                 english = p["orig"]  # ОАЭ: оригинал DBC уже на английском
             else:  # перевод привязан к конкретной цитате; если выбрана другая — строки EN нет
-                english = en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None
+                english = ge_map.get(p["ru"][:80]) or (en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None)
             if english:
                 lines += ["EN: " + esc(cut(english, n(330)))]
             lines.append("")
@@ -83,7 +84,7 @@ def format_example(ex, en=None, scale=1.0):
               f'<a href="{ex["url"]}#ru">Открыть тему на портале</a>']
     text = "\n".join(lines)
     if len(text) > LIMIT and scale > 0.3:  # не обрезаем тегами: сжимаем цитаты и пересобираем
-        return format_example(ex, {ex["id"]: en}, scale * 0.8)
+        return format_example(ex, {ex["id"]: en, "_ge": ge_map}, scale * 0.8)
     return text
 
 
