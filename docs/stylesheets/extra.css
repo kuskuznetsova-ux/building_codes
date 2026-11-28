@@ -101,3 +101,7 @@
 .matrix.eu table:not([class]) td:not(:first-child):hover { background: var(--md-accent-fg-color--transparent); }
 .matrix.fire table:not([class]) td:not(:first-child):has(a.more),
 .matrix.eu table:not([class]) td:not(:first-child):has(a.more) { padding-bottom: 2.3em; }
+
+/* Цитата на английском в английской версии: без колонки перевода */
+.md-typeset .pair.single { grid-template-columns: 1fr; }
+.md-typeset .pair.single .orig { border-right: 0; padding-right: 0; }
