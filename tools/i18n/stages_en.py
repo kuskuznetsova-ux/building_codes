@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, '..', '..', 'docs', 'stadii')
 DICT = os.path.join(HERE, 'ru_en_stages.json')
 LANG = {'ru': 'Russian', 'srpski': 'Serbian', 'ka': 'Georgian', 'en': 'English', 'de': 'German', 'fr': 'French',
-        'es': 'Spanish', 'hr': 'Croatian', 'cs': 'Czech'}
+        'es': 'Spanish', 'hr': 'Croatian', 'cs': 'Czech', 'ru (офиц. перевод)': 'Russian (official translation)'}
 LABEL_WORDS = [  # порядок важен: длинные раньше
     ('актуально на момент публикации', 'valid as of publication'),
     ('(первичная редакция)', '(original edition)'),
@@ -19,6 +19,8 @@ LABEL_WORDS = [  # порядок важен: длинные раньше
     ('Закон', 'Law'), ('Кодекс', 'Code'), ('ГрК РФ', 'Urban Planning Code of the RF'),
     ('чл.', 'Art.'), ('ст.', 'Art.'), ('п.', 'cl.'), ('пп.', 'cl.'), ('табл.', 'Table'), ('ч.', 'Part'),
     ('прил.', 'App.'), ('Прил.', 'App.'), ('разд.', 'Sect.'), ('гл.', 'Ch.'), ('абз.', 'para.'),
+    ('(Чехия)', '(Czechia)'), ('(Франция)', '(France)'), ('(Германия)', '(Germany)'), ('(Австрия)', '(Austria)'), ('(Испания)', '(Spain)'),
+    ('(по описанию iTeh)', '(as described by iTeh)'), ('(по описанию', '(as described by'), ('стадии', 'stages'), ('стадия', 'stage'), ('(чешск.)', '(Czech)'),
     (' и ', ' and '), ('офиц. перевод', 'official translation'), ('исходная редакция', 'original edition'),
 ]
 TABS = {'Россия': 'Russia', 'Сербия': 'Serbia', 'ЕС (EN 16310)': 'EU (EN 16310)', 'ЕС': 'EU',
@@ -82,21 +84,27 @@ PAIR = re.compile(r'(?P<ind> *)<div class="pair" markdown>\n(?P=ind)<div class="
 ORIG = re.compile(r'^(?P<ind> *)\*(?P<lang>[^*·]+?) · (?P<label>[^*]+?):\*(?P<rest>.*)$', re.S)
 
 
+def orig_par(par, ind):
+    """Один абзац-цитата в колонке оригинала: переводим только подпись; возвращает (текст, код языка)."""
+    om = ORIG.match(par.split('\n')[0])
+    if not om:
+        return par, ''
+    lang_code = om.group('lang').strip()
+    rest = om.group('rest')
+    sm = re.match(r'\s*<small class="actual">(.*?)</small>(.*)$', rest, re.S)
+    small = ''
+    if sm:
+        small = ' <small class="actual">' + tr_label(sm.group(1)) + '</small>'
+        rest = sm.group(2)
+    head = f'{ind}*{LANG.get(lang_code, lang_code)} · {tr_label(om.group("label"))}:*{small}{rest}'
+    return '\n'.join([head] + par.split('\n')[1:]), lang_code
+
+
 def pair(m):
     ind, orig, ru = m.group('ind'), m.group('orig'), m.group('ru')
-    om = ORIG.match(orig.split('\n')[0])
-    lang_code = om.group('lang').strip() if om else ''
-    if om:
-        rest = om.group('rest')
-        sm = re.match(r'\s*<small class="actual">(.*?)</small>(.*)$', rest, re.S)
-        small = ''
-        if sm:
-            small = ' <small class="actual">' + tr_label(sm.group(1)) + '</small>'
-            rest = sm.group(2)
-        head = f'{ind}*{LANG.get(lang_code, lang_code)} · {tr_label(om.group("label"))}:*{small}{rest}'
-        orig_out = '\n'.join([head] + orig.split('\n')[1:])
-    else:
-        orig_out = orig
+    parts = [orig_par(par, ind) for par in orig.split('\n\n')]
+    orig_out = '\n\n'.join(p[0] for p in parts)
+    lang_code = parts[0][1]
     if lang_code == 'en':  # оригинал уже на английском
         return f'{ind}<div class="pair single" markdown>\n{ind}<div class="orig" markdown>\n\n{orig_out}\n\n{ind}</div>\n{ind}</div>'
     ru_out = '\n'.join(line(x) for x in ru.split('\n'))
