@@ -15,7 +15,8 @@ import urllib.request
 
 EXAMPLES = Path(__file__).resolve().parent / "examples.json"
 ENGLISH = Path(__file__).resolve().parent / "en.json"
-START = date(2026, 11, 30)  # в этот день уходит первый пример
+SUMMARIES = Path(__file__).resolve().parent / "summaries.json"
+START = date(2026, 11, 29)  # в этот день уходит первый пример
 LIMIT = 4000
 
 
@@ -45,21 +46,26 @@ def rank(x):
 
 
 def pick(items, today=None, index=None):
+    good = lambda p: bool(p) and not p.get("weak")
+    # внутри группы сначала самые содержательные темы: где есть подходящие цитаты и ОАЭ, и Грузии
     ordered = sorted((x for x in items if rank(x) < 9),
-                     key=lambda x: (rank(x), not (x["ae"] and x["ge"]), x["id"]))
+                     key=lambda x: (rank(x), 2 - good(x["ae"]) - good(x["ge"]), x["id"]))
     i = index if index is not None else max(0, ((today or date.today()) - START).days)
     return ordered[i % len(ordered)]
 
 
-def format_example(ex, en=None, scale=1.0):
+def format_example(ex, en=None, scale=1.0, summaries=None):
     esc = lambda s: html.escape(s, quote=False)
+    ge_map = (en or {}).get("_ge", {})
     en = (en or {}).get(ex["id"], {})
     n = lambda k: int(k * scale)
     lines = [f"<b>Норма дня · {esc(ex['topic'])}</b>", ""]
+    sm = (summaries or {}).get(ex["id"])
+    if sm:  # краткое сравнение стран с цифрами — сверху, затем подробности по каждой стране
+        lines += ["<b>Коротко</b>", esc(sm["ru"]), "", "<i>In short:</i> " + esc(sm["en"]), "", "<b>Подробнее</b>", ""]
     ru = ex["ru"]
     lines += [f"<b>Россия</b> — {esc(ru['label'].split(' · ', 1)[-1])}",
-              f"<i>{esc(cut(ru['orig'], n(380)))}</i>", "",
-              esc(cut(ru["ru"], n(330)))]
+              esc(cut(ru["ru"], n(420)))]
     if en.get("ru"):
         lines += ["", "EN: " + esc(cut(en["ru"], n(330)))]
     lines.append("")
@@ -75,7 +81,7 @@ def format_example(ex, en=None, scale=1.0):
             if key == "ae":
                 english = p["orig"]  # ОАЭ: оригинал DBC уже на английском
             else:  # перевод привязан к конкретной цитате; если выбрана другая — строки EN нет
-                english = en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None
+                english = ge_map.get(p["ru"][:80]) or (en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None)
             if english:
                 lines += ["EN: " + esc(cut(english, n(330)))]
             lines.append("")
@@ -83,7 +89,7 @@ def format_example(ex, en=None, scale=1.0):
               f'<a href="{ex["url"]}#ru">Открыть тему на портале</a>']
     text = "\n".join(lines)
     if len(text) > LIMIT and scale > 0.3:  # не обрезаем тегами: сжимаем цитаты и пересобираем
-        return format_example(ex, {ex["id"]: en}, scale * 0.8)
+        return format_example(ex, {ex["id"]: en, "_ge": ge_map}, scale * 0.8, summaries)
     return text
 
 
@@ -106,7 +112,8 @@ def main():
     a = ap.parse_args()
     items = json.loads(EXAMPLES.read_text(encoding="utf-8"))
     en = json.loads(ENGLISH.read_text(encoding="utf-8")) if ENGLISH.exists() else {}
-    text = format_example(pick(items, index=a.index), en)
+    summaries = json.loads(SUMMARIES.read_text(encoding="utf-8")) if SUMMARIES.exists() else {}
+    text = format_example(pick(items, index=a.index), en, summaries=summaries)
     if a.dry_run:
         print(text)
     else:

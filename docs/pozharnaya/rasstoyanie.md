@@ -211,7 +211,41 @@
 
 === "ОАЭ (Дубай)"
 
-    ⏳ Не сверено: UAE Fire and Life Safety Code (Civil Defence) недоступен для скачивания; Dubai Building Code (DBC 2021) по этой теме только отсылает к нему. См. также [7.1 Доступная среда](../dostupnaya/index.md).
+    Данные Civil Defence (FLSC) приведены ниже по таблицам 3.14–3.16; прочие разделы кодекса ⏳ не сверены. См. также [7.1 Доступная среда](../dostupnaya/index.md).
+
+
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.5.4, табл. 3.16 (общий путь, тупик, путь эвакуации: жилые):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.5.4. Limitations of Commonpath, Dead ends and Travel Distance in buildings shall be as per Table 3.16. Where “S” is building protected by sprinkler system, “NS” is building not protected with sprinkler system, “NR” is No Requirements and “NA” is Not Applicable.
+
+    | OCCUPANCY | COMMONPATH | DEAD END | TRAVEL DISTANCE |
+    |---|---|---|---|
+    | 6. RESIDENTIAL GROUP A — i. Apartment Main door to exit | S 15 m, NS 10.7 m | S 15 m, NS 10.7 m | S 61 m, NS 30 m |
+    | 6. RESIDENTIAL GROUP A — ii. Within Apartment to Main door | S 38 m, NS 23 m | NA | S 38 m, NS 23 m |
+    | 6. RESIDENTIAL GROUP A — iii. Apartment Main door to Outside Stair | S 15 m, NS 10.7 m | S 15 m, NS 10.7 m | S 61 m, NS 30 m |
+    | 6. RESIDENTIAL GROUP A — iv. Other than dwelling units to Exit Stair | S 15 m, NS 10.7 m | S 15 m, NS 10.7 m | S 76 m, NS 61 m |
+
+    </div>
+    <div class="ru" markdown>
+
+    Общий путь, тупик и путь эвакуации (S — здание со спринклерами, NS — без спринклеров). Жилые здания, группа A: от входной двери квартиры до выхода — общий путь 15 м (без спринклеров 10,7 м), тупик 15 м (10,7 м), путь эвакуации 61 м (без спринклеров 30 м); внутри квартиры до входной двери — 38 м (без спринклеров 23 м); от входной двери квартиры до наружной лестницы — как до выхода; из нежилых помещений до эвакуационной лестницы — путь 76 м (61 м).
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
+    **Источники**
+
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 
