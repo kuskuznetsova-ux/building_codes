@@ -15,7 +15,7 @@ import urllib.request
 
 EXAMPLES = Path(__file__).resolve().parent / "examples.json"
 ENGLISH = Path(__file__).resolve().parent / "en.json"
-START = date(2026, 11, 30)  # в этот день уходит первый пример
+START = date(2026, 11, 29)  # в этот день уходит первый пример
 LIMIT = 4000
 
 
