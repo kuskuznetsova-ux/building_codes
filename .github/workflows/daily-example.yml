@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Собрать примеры из страниц портала
-        run: python tools/daily_bot/build_examples.py docs
+        run: python tools/daily_bot/build_examples.py docs && python tools/daily_bot/matrix_rows.py docs
       - name: Тесты
         run: python tools/daily_bot/test_daily.py
       - name: Пример дня

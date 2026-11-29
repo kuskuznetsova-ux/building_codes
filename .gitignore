@@ -3,3 +3,4 @@ __pycache__/
 tools/src/
 *.pyc
 tools/daily_bot/examples.json
+tools/daily_bot/rows.json
