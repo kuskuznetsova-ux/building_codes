@@ -43,10 +43,29 @@ def tab_blocks(text):
     return out
 
 
+def flat_table(text):
+    """Строки markdown-таблицы -> «ячейка — ячейка; …» (первая строка — заголовок, пропускается)."""
+    out, head = [], True
+    for l in text.split("\n"):
+        if l.strip().startswith("|"):
+            if re.match(r"^\s*\|[\s\-|]+\|\s*$", l):
+                continue
+            cells = [c.strip() for c in l.strip().strip("|").split("|")]
+            if head:
+                head = False
+                continue
+            out.append(" — ".join(cells) + ";")
+        else:
+            out.append(l)
+    return "\n".join(out)
+
+
 def pairs_of(block):
     """Все пары «оригинал — русский» вкладки (без таблиц, они в сообщении не читаются)."""
     out = []
     for orig, ru in PAIR.findall(block):
+        if "FLSC" in orig[:200] and "|" in orig:
+            orig = flat_table(orig)  # таблицы FLSC воспроизведены вручную: читаем строки как фразы
         if "|" in orig or "|" in ru:
             continue
         orig, ru = clean(orig), clean(ru)
@@ -71,7 +90,7 @@ MIN_SHARED = 2
 
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 # ручной выбор цитат там, где автоподбор недостаточно точен: {id страницы: {страна: номер цитаты на вкладке}}
-PICKS = {"pozharnaya/avtostoyanki": {"ge": 5}}
+PICKS = {"pozharnaya/avtostoyanki": {"ge": 7, "ae": 2}}
 
 
 def best_pair(candidates, ru_pair, topic, forced=None):

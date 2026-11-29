@@ -65,9 +65,9 @@ def format_example(ex, en=None, scale=1.0, summaries=None):
         lines += ["<b>Коротко</b>", esc(sm["ru"]), "", "<i>In short:</i> " + esc(sm["en"]), "", "<b>Подробнее</b>", ""]
     ru = ex["ru"]
     lines += [f"<b>Россия</b> — {esc(ru['label'].split(' · ', 1)[-1])}",
-              esc(cut(ru["ru"], n(420)))]
+              esc(cut(ru["ru"], n(700)))]
     if en.get("ru"):
-        lines += ["", "EN: " + esc(cut(en["ru"], n(330)))]
+        lines += ["", "EN: " + esc(cut(en["ru"], n(650)))]
     lines.append("")
     for key, name in (("ae", "ОАЭ (Дубай)"), ("ge", "Грузия")):
         p = ex[key]
@@ -77,13 +77,13 @@ def format_example(ex, en=None, scale=1.0, summaries=None):
         elif p.get("weak"):
             lines += [f"<b>{link}</b> — точного аналога этой нормы в портале пока нет (⏳); вкладка страны ниже по ссылке.", ""]
         else:
-            lines += [f"<b>{link}</b> — {esc(p['label'].split(' · ', 1)[-1])}", esc(cut(p["ru"], n(330)))]
+            lines += [f"<b>{link}</b> — {esc(p['label'].split(' · ', 1)[-1])}", esc(cut(p["ru"], n(650)))]
             if key == "ae":
                 english = p["orig"]  # ОАЭ: оригинал DBC уже на английском
             else:  # перевод привязан к конкретной цитате; если выбрана другая — строки EN нет
                 english = ge_map.get(p["ru"][:80]) or (en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None)
             if english:
-                lines += ["EN: " + esc(cut(english, n(330)))]
+                lines += ["EN: " + esc(cut(english, n(650)))]
             lines.append("")
     lines += ["Сопоставление — по теме страницы; перед использованием сверяйте с первоисточником.",
               f'<a href="{ex["url"]}#ru">Открыть тему на портале</a>']
