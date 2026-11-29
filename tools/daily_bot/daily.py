@@ -15,6 +15,7 @@ import urllib.request
 
 EXAMPLES = Path(__file__).resolve().parent / "examples.json"
 ENGLISH = Path(__file__).resolve().parent / "en.json"
+ROWS = Path(__file__).resolve().parent / "rows.json"
 SUMMARIES = Path(__file__).resolve().parent / "summaries.json"
 START = date(2026, 11, 29)  # в этот день уходит первый пример
 LIMIT = 4000
@@ -65,9 +66,9 @@ def format_example(ex, en=None, scale=1.0, summaries=None):
         lines += ["<b>Коротко</b>", esc(sm["ru"]), "", "<i>In short:</i> " + esc(sm["en"]), "", "<b>Подробнее</b>", ""]
     ru = ex["ru"]
     lines += [f"<b>Россия</b> — {esc(ru['label'].split(' · ', 1)[-1])}",
-              esc(cut(ru["ru"], n(420)))]
+              esc(cut(ru["ru"], n(700)))]
     if en.get("ru"):
-        lines += ["", "EN: " + esc(cut(en["ru"], n(330)))]
+        lines += ["", "EN: " + esc(cut(en["ru"], n(650)))]
     lines.append("")
     for key, name in (("ae", "ОАЭ (Дубай)"), ("ge", "Грузия")):
         p = ex[key]
@@ -77,19 +78,51 @@ def format_example(ex, en=None, scale=1.0, summaries=None):
         elif p.get("weak"):
             lines += [f"<b>{link}</b> — точного аналога этой нормы в портале пока нет (⏳); вкладка страны ниже по ссылке.", ""]
         else:
-            lines += [f"<b>{link}</b> — {esc(p['label'].split(' · ', 1)[-1])}", esc(cut(p["ru"], n(330)))]
+            lines += [f"<b>{link}</b> — {esc(p['label'].split(' · ', 1)[-1])}", esc(cut(p["ru"], n(650)))]
             if key == "ae":
                 english = p["orig"]  # ОАЭ: оригинал DBC уже на английском
             else:  # перевод привязан к конкретной цитате; если выбрана другая — строки EN нет
                 english = ge_map.get(p["ru"][:80]) or (en.get("ge") if p["ru"].startswith(en.get("ge_src", "\0")) else None)
             if english:
-                lines += ["EN: " + esc(cut(english, n(330)))]
+                lines += ["EN: " + esc(cut(english, n(650)))]
             lines.append("")
     lines += ["Сопоставление — по теме страницы; перед использованием сверяйте с первоисточником.",
               f'<a href="{ex["url"]}#ru">Открыть тему на портале</a>']
     text = "\n".join(lines)
     if len(text) > LIMIT and scale > 0.3:  # не обрезаем тегами: сжимаем цитаты и пересобираем
         return format_example(ex, {ex["id"]: en, "_ge": ge_map}, scale * 0.8, summaries)
+    return text
+
+
+def row_rank(r):
+    return rank({"id": r["page"]})
+
+
+def pick_row(rows, today=None, index=None):
+    ordered = sorted((r for r in rows if row_rank(r) < 9), key=lambda r: (row_rank(r), r["id"]))
+    i = index if index is not None else max(0, ((today or date.today()) - START).days)
+    return ordered[i % len(ordered)]
+
+
+def format_row(r, scale=1.0):
+    """Строка матрицы портала: Россия — ОАЭ — Грузия, затем то же по-английски."""
+    esc = lambda s: html.escape(s, quote=False)
+    n = lambda k: int(k * scale)
+    names = (("ru", "Россия", "Russia"), ("ae", "ОАЭ (Дубай)", "UAE (Dubai)"), ("ge", "Грузия", "Georgia"))
+    lines = [f"<b>Норма дня · {esc(r['aspect'])}</b>", ""]
+    for k, ru_name, _ in names:
+        name = f'<a href="{r["url"]}#{k}">{ru_name}</a>'
+        lines += [f"<b>{name}</b>", esc(cut(r["ru"][k], n(900))), ""]
+    en = r.get("en")
+    if en:
+        lines += ["<b>English</b>", ""]
+        for k, _, en_name in names:
+            lines += [f"<b>{en_name}</b>", esc(cut(en[k], n(900))), ""]
+    lines += ["Сопоставление — строка сравнительной матрицы портала; перед использованием сверяйте с первоисточником.",
+              f'<a href="{r["url"]}">Открыть тему на портале</a>']
+    text = "\n".join(lines)
+    if len(text) > LIMIT and scale > 0.3:
+        return format_row(r, scale * 0.8)
     return text
 
 
@@ -110,10 +143,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--index", type=int)
     a = ap.parse_args()
-    items = json.loads(EXAMPLES.read_text(encoding="utf-8"))
-    en = json.loads(ENGLISH.read_text(encoding="utf-8")) if ENGLISH.exists() else {}
-    summaries = json.loads(SUMMARIES.read_text(encoding="utf-8")) if SUMMARIES.exists() else {}
-    text = format_example(pick(items, index=a.index), en, summaries=summaries)
+    text = format_row(pick_row(json.loads(ROWS.read_text(encoding="utf-8")), index=a.index))
     if a.dry_run:
         print(text)
     else:

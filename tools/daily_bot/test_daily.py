@@ -7,11 +7,31 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import daily
 import build_examples
+import matrix_rows
 
 build_examples.main(Path(__file__).resolve().parents[2] / "docs")
 ITEMS = json.loads((Path(daily.__file__).parent / "examples.json").read_text(encoding="utf-8"))
 EN = json.loads(daily.ENGLISH.read_text(encoding="utf-8"))
 SUM = json.loads(daily.SUMMARIES.read_text(encoding="utf-8"))
+
+
+ROWS = matrix_rows.build(Path(__file__).resolve().parents[2] / "docs")
+
+
+class Rows(unittest.TestCase):
+    def test_rows_have_three_countries_and_fit(self):
+        self.assertGreater(len(ROWS), 10)
+        for r in ROWS:
+            t = daily.format_row(r)
+            self.assertLessEqual(len(t), daily.LIMIT)
+            for w in ("Россия", "ОАЭ", "Грузия"):
+                self.assertIn(w, t)
+            self.assertNotIn("⏳ не", r["ru"]["ru"][:3])
+
+    def test_rows_rotate_and_have_english(self):
+        a, b = daily.pick_row(ROWS, index=0), daily.pick_row(ROWS, index=1)
+        self.assertNotEqual(a["id"], b["id"])
+        self.assertTrue(any("en" in r for r in ROWS))
 
 
 class T(unittest.TestCase):
