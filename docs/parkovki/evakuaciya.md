@@ -103,9 +103,78 @@
     </div>
     </div>
 
+    
+
+
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.4.8 (стоянки: удалённость выходов):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.4.8. Remoteness of exits as per Table 3.15.a. shall not apply to basements and podiums where the area is only used for parking vehicles, generator rooms, server rooms, battery rooms and service rooms, provided the travel distance requirements of 61m are met. The remoteness of stairs in such podiums and basements shall be as per Table 3.15.b.
+
+    </div>
+    <div class="ru" markdown>
+
+    Правило удалённости выходов по табл. 3.15.a не применяется к подвалам и подиумам, используемым только для стоянки автомобилей, генераторных, серверных, аккумуляторных и служебных помещений, при условии соблюдения пути эвакуации 61 м; удалённость лестниц в них — по табл. 3.15.b.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.3.1, табл. 3.14 (число путей эвакуации):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.3.1. Minimum number of means of egress from any storey or portion thereof shall be as per Table 3.14.
+
+    | CRITERIA | NUMBER OF EXITS |
+    |---|---|
+    | i. ANY BUILDING, FLOOR, STOREY | Minimum 2 Means of Egress |
+    | ii. OCCUPANT LOAD LESS THAN 500 | Minimum 2 Exits |
+    | iii. OCCUPANT LOAD 500 - 1000 | Not less than 3 Exits |
+    | iv. OCCUPANT LOAD MORE THAN 1000 | Not less than 4 Exits |
+    | v. BALCONY, MEZZANINE, | Minimum 2 Means of Egress |
+    | vi. OCCUPANT LOAD MORE THAN 6000 AT OUTDOORS | Not less than 3 Exits |
+    | vii. OCCUPANT LOAD MORE THAN 9000 AT OUTDOORS | Not less than 4 Exits |
+
+    </div>
+    <div class="ru" markdown>
+
+    Минимальное число путей эвакуации с любого этажа или его части — по табл. 3.14: любое здание, этаж — не менее 2 путей эвакуации; нагрузка менее 500 человек — не менее 2 выходов; 500–1000 — не менее 3; более 1000 — не менее 4; балкон, мезонин — не менее 2; на открытом воздухе при нагрузке более 6000 — не менее 3, более 9000 — не менее 4 выходов.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, табл. 3.15.b (подземные и открытые стоянки):* <small class="actual">актуально на момент публикации 29.11.26</small> | BUILDING | EXIT REMOTENESS |
+    |---|---|
+    | i. BASEMENT AND ENCLOSED PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, WITH SPRINKLER PROTECTION | Maximum of 61 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | ii. BASEMENT AND ENCLOSED PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, NON-SPRINKLERED | Maximum of 46 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | iii. OPEN PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, SPRINKLERED | Maximum of 122 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | iv. OPEN PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, NON-SPRINKLERED | Maximum of 122 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+
+    (Measurement: walking distance from the most remote parking lot, along the natural path of travel to an exit.)
+
+    </div>
+    <div class="ru" markdown>
+
+    Подвал и закрытый подиум только под стоянку и служебные помещения: со спринклерами — путь от самой удалённой точки до двери выхода не более 61 м, без спринклеров — 46 м; тупик и общий путь — не более 15 м. Открытый подиум (со спринклерами и без них): путь не более 122 м, тупик и общий путь — не более 15 м. Расстояние измеряют от самого удалённого места стоянки по естественному пути движения до выхода.
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
     **Источники**
 
     - [DBC 2021, B.7.2.3.3](https://dda.gov.ae/-/media/DC97EA219133466D908BDEC8A462A2A8.pdf)
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 

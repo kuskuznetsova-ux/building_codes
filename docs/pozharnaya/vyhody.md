@@ -233,9 +233,67 @@
     </div>
     </div>
 
+    
+
+
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.3.1, табл. 3.14 (число путей эвакуации):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.3.1. Minimum number of means of egress from any storey or portion thereof shall be as per Table 3.14.
+
+    | CRITERIA | NUMBER OF EXITS |
+    |---|---|
+    | i. ANY BUILDING, FLOOR, STOREY | Minimum 2 Means of Egress |
+    | ii. OCCUPANT LOAD LESS THAN 500 | Minimum 2 Exits |
+    | iii. OCCUPANT LOAD 500 - 1000 | Not less than 3 Exits |
+    | iv. OCCUPANT LOAD MORE THAN 1000 | Not less than 4 Exits |
+    | v. BALCONY, MEZZANINE, | Minimum 2 Means of Egress |
+    | vi. OCCUPANT LOAD MORE THAN 6000 AT OUTDOORS | Not less than 3 Exits |
+    | vii. OCCUPANT LOAD MORE THAN 9000 AT OUTDOORS | Not less than 4 Exits |
+
+    </div>
+    <div class="ru" markdown>
+
+    Минимальное число путей эвакуации с любого этажа или его части — по табл. 3.14: любое здание, этаж — не менее 2 путей эвакуации; нагрузка менее 500 человек — не менее 2 выходов; 500–1000 — не менее 3; более 1000 — не менее 4; балкон, мезонин — не менее 2; на открытом воздухе при нагрузке более 6000 — не менее 3, более 9000 — не менее 4 выходов.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.4.5, табл. 3.15.a (удалённость выходов друг от друга):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.4.5. Remoteness of Exit arrangement in buildings shall be as per Table 3.15.a.
+
+    | BUILDING | EXIT REMOTENESS | MEASUREMENT OF DISTANCE |
+    |---|---|---|
+    | i. LOWRISE, SPRINKLERED | 1/3 of floor diagonal | Shortest walking distance between exits |
+    | ii. LOWRISE, NON SPRINKLERED | 1/2 of floor diagonal | Shortest walking distance between exits |
+    | iii. MIDRISE, SPRINKLERED | 1/3 of floor diagonal | Shortest walking distance between exits |
+    | iv. MIDRISE, NON SPRINKLERED | 1/2 of floor diagonal | Shortest walking distance between exits |
+    | v. HIGHRISE, SPRINKLERED | 1/3 of floor diagonal | Straight line between center of exit doors |
+    | vi. SUPER HIGHRISE, SPRINKLERED | 1/3 of floor diagonal | Straight line between center of exit doors |
+
+    </div>
+    <div class="ru" markdown>
+
+    Выходы разносят на расстояние: в малоэтажных и среднеэтажных зданиях со спринклерами — не менее 1/3 диагонали этажа, без спринклеров — 1/2 диагонали (по кратчайшему пути ходьбы между выходами); в высотных и супервысотных зданиях со спринклерами — 1/3 диагонали (по прямой между центрами дверей выходов).
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
     **Источники**
 
     - [DBC 2021, B.6.4.1](https://dda.gov.ae/-/media/DC97EA219133466D908BDEC8A462A2A8.pdf)
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 

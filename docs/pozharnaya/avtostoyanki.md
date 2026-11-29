@@ -10,8 +10,8 @@
 | Аспект | Россия | Сербия | ЕС (пример: Германия) | Англия | ОАЭ (Дубай) | Грузия | Индия |
 |---|---|---|---|---|---|---|---|
 | **Типы** | Закрытые стоянки; механизированные — отдельные требования ([СП 1, п. 8.4](avtostoyanki.md#ru)) | ⏳ не сверено: специальный правилник о гаражах не найден | Малые ≤100 м², средние до 1000 м², большие >1000 м²; открытые — проёмы ≥1/3 площади наружных стен ([§ 2](avtostoyanki.md#eu)) | Открытая (open-sided): нет подвалов, проёмы ≥1/20 площади этажа; прочие — не открытые ([п. 11.2](avtostoyanki.md#uk)) | ⏳ не вынесено: типы стоянок — по DBC 2021 и UAE FLSC ([вкладка](avtostoyanki.md#ae)) | Частные гаражи и навесы (п. 406.3), общественные стоянки (п. 406.4), открытые стоянки-гаражи (п. 406.5) ([Пост. № 41](avtostoyanki.md#ge)) | ⏳ NBC 2016 Part 4, Annex H не вынесен; размеры мест — DCPR 2034, п. 44(1)(ii) ([вкладка](avtostoyanki.md#in)) |
-| **Выходы с этажа** | ≥2 рассредоточенных; один можно на рампу или в смежный отсек ([п. 8.4.3](avtostoyanki.md#ru)) | ⏳ | ≥2 независимых пути; в надземных достаточно одного, если выход наружу ≤10 м ([§ 14](avtostoyanki.md#eu)) | ⏳ не сверено (разд. 13) | Стоянка не должна перекрывать пожарные выходы, подходы к ним и путь наружу; число выходов — по UAE FLSC ⏳ ([DBC B.7.2.3.3](avtostoyanki.md#ae)) | ≥2 выхода с этажа; 3 при нагрузке 501–1000 человек, 4 при >1000; открытые стоянки — внутренние лестницы не требуются; механизированные — один выход ([п. 1021.1, 1021.2, 1021.2.4](avtostoyanki.md#ge)) | ⏳ не найдено для стоянок |
-| **Расстояние до выхода** | Подземная: 40 м между выходами, 20 м в тупике; надземная: 60 / 25 м ([табл. 19](avtostoyanki.md#ru)) | ⏳ | Открытые гаражи ≤50 м, закрытые ≤35 м ([§ 14 Abs. 2](avtostoyanki.md#eu)) | ⏳ | ⏳ не вынесено | ⏳ для стоянок не вынесено (общая табл. 1016.2 — см. тему 2.5) | ⏳ |
+| **Выходы с этажа** | ≥2 рассредоточенных; один можно на рампу или в смежный отсек ([п. 8.4.3](avtostoyanki.md#ru)) | ⏳ | ≥2 независимых пути; в надземных достаточно одного, если выход наружу ≤10 м ([§ 14](avtostoyanki.md#eu)) | ⏳ не сверено (разд. 13) | Стоянка не должна перекрывать пожарные выходы, подходы к ним и путь наружу; ≥2 пути эвакуации; при нагрузке 500–1000 чел. ≥3, свыше 1000 ≥4; нагрузка — 1 чел. на 27,9 м² ([FLSC, табл. 3.14 и 3.13](avtostoyanki.md#ae); [DBC B.7.2.3.3](avtostoyanki.md#ae)) | ≥2 выхода с этажа; 3 при нагрузке 501–1000 человек, 4 при >1000; открытые стоянки — внутренние лестницы не требуются; механизированные — один выход ([п. 1021.1, 1021.2, 1021.2.4](avtostoyanki.md#ge)) | ⏳ не найдено для стоянок |
+| **Расстояние до выхода** | Подземная: 40 м между выходами, 20 м в тупике; надземная: 60 / 25 м ([табл. 19](avtostoyanki.md#ru)) | ⏳ | Открытые гаражи ≤50 м, закрытые ≤35 м ([§ 14 Abs. 2](avtostoyanki.md#eu)) | ⏳ | Подвал и закрытый подиум: ≤61 м со спринклерами, ≤46 м без; открытый подиум ≤122 м; тупик и общий путь ≤15 м ([FLSC, табл. 3.15.b](avtostoyanki.md#ae)) | ⏳ для стоянок не вынесено (общая табл. 1016.2 — см. тему 2.5) | ⏳ |
 | **Пожарные отсеки** | Подземные: до 3000 м² (I С0 — 5 этажей; II С0 — 3), +100% с секциями; надземные закрытые: одноэтажные до 10400 м², многоэтажные до 5200 м² (I–II С0) ([СП 2.13130, табл. 6.5–6.6](avtostoyanki.md#ru)) | Площадь сектора в части для парковки может быть больше ([80/2015, чл. 15](avtostoyanki.md#rs)) | Надземные закрытые ≤5000 м², прочие закрытые ≤2500 м²; вдвое больше при автоматическом тушении ([§ 12](avtostoyanki.md#eu)) | ⏳ | ⏳ не вынесено | ⏳ не вынесено | ⏳ |
 | **Автоматическое тушение** | Обязательно в подземных и от 2 этажей; одноэтажные надземные — от 7000 м² (С0) или 3600 м² (С1) ([СП 486](avtostoyanki.md#ru)) | ⏳ | Большие гаражи на уровнях глубже 4 м и автоматические гаражи >20 мест ([§ 17](avtostoyanki.md#eu)) | Обычно не ожидается ([AD B Vol 2, разд. 18](avtostoyanki.md#uk)) | ⏳ не вынесено | Закрытая стоянка (СЧ‑2): спринклеры во всём здании при площади отсека >1200 м² или если стоянка под помещениями других групп (кроме СЦ‑3); грузовики и автобусы — >500 м² ([п. 903.2.10](avtostoyanki.md#ge)) | ⏳ |
 | **Огнестойкость** | Степень I–V и класс С0–С3 определяют этажность и площадь отсека: надземная закрытая — до 9 этажей (I–II С0), до 5 (III С0) ([табл. 6.6](avtostoyanki.md#ru)) | ⏳ | Как для зданий класса 5 по МВО ([§ 2 Abs. 9](avtostoyanki.md#eu)) | Открытая: 15 мин (до 30 м), 60 мин выше; прочие: 30–120 мин ([табл. B2](avtostoyanki.md#uk)) | ⏳ не вынесено | Открытые стоянки-гаражи — конструкции I, II или IV типа ([п. 406.5.1](avtostoyanki.md#ge)) | ⏳ |
@@ -355,9 +355,95 @@
     </div>
     </div>
 
+    
+
+
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.4.8 (стоянки: удалённость выходов):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.4.8. Remoteness of exits as per Table 3.15.a. shall not apply to basements and podiums where the area is only used for parking vehicles, generator rooms, server rooms, battery rooms and service rooms, provided the travel distance requirements of 61m are met. The remoteness of stairs in such podiums and basements shall be as per Table 3.15.b.
+
+    </div>
+    <div class="ru" markdown>
+
+    Правило удалённости выходов по табл. 3.15.a не применяется к подвалам и подиумам, используемым только для стоянки автомобилей, генераторных, серверных, аккумуляторных и служебных помещений, при условии соблюдения пути эвакуации 61 м; удалённость лестниц в них — по табл. 3.15.b.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, п. 4.3.1, табл. 3.14 (число путей эвакуации):* <small class="actual">актуально на момент публикации 29.11.26</small> 4.3.1. Minimum number of means of egress from any storey or portion thereof shall be as per Table 3.14.
+
+    | CRITERIA | NUMBER OF EXITS |
+    |---|---|
+    | i. ANY BUILDING, FLOOR, STOREY | Minimum 2 Means of Egress |
+    | ii. OCCUPANT LOAD LESS THAN 500 | Minimum 2 Exits |
+    | iii. OCCUPANT LOAD 500 - 1000 | Not less than 3 Exits |
+    | iv. OCCUPANT LOAD MORE THAN 1000 | Not less than 4 Exits |
+    | v. BALCONY, MEZZANINE, | Minimum 2 Means of Egress |
+    | vi. OCCUPANT LOAD MORE THAN 6000 AT OUTDOORS | Not less than 3 Exits |
+    | vii. OCCUPANT LOAD MORE THAN 9000 AT OUTDOORS | Not less than 4 Exits |
+
+    </div>
+    <div class="ru" markdown>
+
+    Минимальное число путей эвакуации с любого этажа или его части — по табл. 3.14: любое здание, этаж — не менее 2 путей эвакуации; нагрузка менее 500 человек — не менее 2 выходов; 500–1000 — не менее 3; более 1000 — не менее 4; балкон, мезонин — не менее 2; на открытом воздухе при нагрузке более 6000 — не менее 3, более 9000 — не менее 4 выходов.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, табл. 3.15.b (подземные и открытые стоянки):* <small class="actual">актуально на момент публикации 29.11.26</small> | BUILDING | EXIT REMOTENESS |
+    |---|---|
+    | i. BASEMENT AND ENCLOSED PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, WITH SPRINKLER PROTECTION | Maximum of 61 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | ii. BASEMENT AND ENCLOSED PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, NON-SPRINKLERED | Maximum of 46 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | iii. OPEN PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, SPRINKLERED | Maximum of 122 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+    | iv. OPEN PODIUM USED ONLY FOR VEHICLE PARKING AND SERVICE ROOMS, NON-SPRINKLERED | Maximum of 122 m of travel path from most remote point to exit door. Dead end and Commonpath shall not exceed 15 m. |
+
+    (Measurement: walking distance from the most remote parking lot, along the natural path of travel to an exit.)
+
+    </div>
+    <div class="ru" markdown>
+
+    Подвал и закрытый подиум только под стоянку и служебные помещения: со спринклерами — путь от самой удалённой точки до двери выхода не более 61 м, без спринклеров — 46 м; тупик и общий путь — не более 15 м. Открытый подиум (со спринклерами и без них): путь не более 122 м, тупик и общий путь — не более 15 м. Расстояние измеряют от самого удалённого места стоянки по естественному пути движения до выхода.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, табл. 3.13 (коэффициенты нагрузки: стоянки):* <small class="actual">актуально на момент публикации 29.11.26</small> | OCCUPANCY | OCCUPANT LOAD FACTOR PER PERSON | STAIR CAPACITY PER PERSON | RAMP CAPACITY PER PERSON |
+    |---|---|---|---|
+    | 19. PARKING, GROUP A,B — i. Enclosed parkings | 27.9 m2 | 7.6 mm | 5 mm |
+    | 19. PARKING, GROUP A,B — ii. Open parkings | 27.9 m2 | 7.6 mm | 5 mm |
+    | 20. PARKING, GROUP C — i. Mechanical/Robotic parkings | 46.5 m2 | 7.6 mm | 5 mm |
+
+    </div>
+    <div class="ru" markdown>
+
+    Нагрузка для стоянок: закрытые и открытые стоянки — 1 человек на 27,9 м²; механизированные (роботизированные) — 1 человек на 46,5 м². Ширина лестницы — 7,6 мм, пандуса — 5 мм на человека.
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
     **Источники**
 
     - [DBC 2021, B.7.2](https://dda.gov.ae/-/media/DC97EA219133466D908BDEC8A462A2A8.pdf)
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 

@@ -60,7 +60,31 @@
 
 === "ОАЭ (Дубай)"
 
-    ⏳ Не найдено.
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 10, п. 2.7.1, табл. 10.5, п. 1.i (дымоудаление в атриумах):* <small class="actual">актуально на момент публикации 29.11.26</small> Atrium spaces shall be protected by a smoke management system, designed in accordance with an engineering analysis and/or computational software to maintain tenable conditions (smoke interface layer) at a minimum height of 1830 mm above the highest walking surface open to the atrium or floor which serves as part of the means of egress, for a duration of 20 minutes or 1.5 times the calculated egress time, whichever is more.
+
+    </div>
+    <div class="ru" markdown>
+
+    Атриумы защищают системой управления дымом, рассчитанной на основе инженерного анализа и (или) программного расчёта: на высоте не менее 1830 мм над самой высокой ходовой поверхностью, открытой в атриум, или над этажом, входящим в путь эвакуации, поддерживаются приемлемые условия (граница дымового слоя) в течение 20 минут или 1,5 расчётного времени эвакуации — что больше.
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
+    **Источники**
+
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 

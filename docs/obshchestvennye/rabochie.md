@@ -49,7 +49,38 @@
 
 === "ОАЭ (Дубай)"
 
-    ⏳ Не найдено.
+    
+
+
+    
+
+    <!-- flsc:start -->
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *en · UAE FLSC, гл. 3, табл. 3.13 и 3.16 (офисы: нагрузка и пути эвакуации):* <small class="actual">актуально на момент публикации 29.11.26</small> | OCCUPANCY | OCCUPANT LOAD FACTOR PER PERSON | STAIR CAPACITY PER PERSON | RAMP CAPACITY PER PERSON |
+    |---|---|---|---|
+    | 2. BUSINESS, GROUP A,B,C. — i. Regular Office areas | 9.3 m2 | 7.6 mm | 5 mm |
+    | 2. BUSINESS, GROUP A,B,C. — ii. Concentrated Office areas | 4.6 m2 | 7.6 mm | 5 mm |
+
+    | OCCUPANCY | COMMONPATH | DEAD END | TRAVEL DISTANCE |
+    |---|---|---|---|
+    | 2. BUSINESS, GROUP A,B,C. — i. Regular Office areas | S 30 m, NS 23 m | S 15 m, NS 6.1 m | S 91 m, NS 61 m |
+
+    </div>
+    <div class="ru" markdown>
+
+    Офисы (Business): нагрузка — 1 человек на 9,3 м² обычных офисных помещений и на 4,6 м² «концентрированных» (с плотным размещением рабочих мест); ширина лестницы 7,6 мм и пандуса 5 мм на человека. Общий путь — 30 м (без спринклеров 23 м), тупик — 15 м (6,1 м), путь эвакуации — 91 м (без спринклеров 61 м).
+
+    </div>
+    </div>
+
+    <!-- flsc:end -->
+
+    **Источники**
+
+    - UAE Fire and Life Safety Code of Practice, 2018 (CDGH-OP-25), Dubai Civil Defence / General Command of Civil Defence
 
 === "Грузия"
 
