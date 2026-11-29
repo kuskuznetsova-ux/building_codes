@@ -11,6 +11,7 @@ import build_examples
 build_examples.main(Path(__file__).resolve().parents[2] / "docs")
 ITEMS = json.loads((Path(daily.__file__).parent / "examples.json").read_text(encoding="utf-8"))
 EN = json.loads(daily.ENGLISH.read_text(encoding="utf-8"))
+SUM = json.loads(daily.SUMMARIES.read_text(encoding="utf-8"))
 
 
 class T(unittest.TestCase):
@@ -21,7 +22,7 @@ class T(unittest.TestCase):
 
     def test_every_example_fits_telegram(self):
         for x in ITEMS:
-            t = daily.format_example(x, EN)
+            t = daily.format_example(x, EN, summaries=SUM)
             self.assertLessEqual(len(t), daily.LIMIT)
             self.assertIn("Россия", t)
             self.assertIn(x["url"], t)

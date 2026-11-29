@@ -69,14 +69,34 @@ COMMON = {"здани", "помещ", "должн", "требо", "допус", 
 MIN_SHARED = 2
 
 
-def best_pair(candidates, ru_pair, topic):
-    """Ближайшая по смыслу цитата страны к российской. weak=True — подходящей нет."""
+NUM = re.compile(r"\d+(?:[.,]\d+)?")
+# ручной выбор цитат там, где автоподбор недостаточно точен: {id страницы: {страна: номер цитаты на вкладке}}
+PICKS = {"pozharnaya/avtostoyanki": {"ge": 5}}
+
+
+def best_pair(candidates, ru_pair, topic, forced=None):
+    """Ближайшая по смыслу цитата страны к российской. weak=True — подходящей нет.
+    Оценка: общие значимые слова + общие числа (числа — главный признак той же нормы);
+    «исключения» и определения в примеры дня не берём, если есть основная норма."""
     if not candidates:
         return None
+    if forced is not None and forced < len(candidates):
+        return {**candidates[forced], "weak": False}
     ref = stems(ru_pair["ru"]) - COMMON  # заголовок темы не учитываем: общий для всех цитат страницы
-    scored = [(len(ref & (stems(c["ru"]) - COMMON)), i, c) for i, c in enumerate(candidates)]
-    score, _, best = max(scored, key=lambda t: (t[0], -t[1]))
+    ref_n = set(NUM.findall(ru_pair["ru"]))
+    scored = []
+    for i, c in enumerate(candidates):
+        words = len(ref & (stems(c["ru"]) - COMMON))
+        nums = len(ref_n & set(NUM.findall(c["ru"])))
+        pen = 2 if re.search(r"исключен|определени", c["label"], re.I) else 0
+        scored.append((words + 2 * nums - pen, words, i, c))
+    score, words, _, best = max(scored, key=lambda t: (t[0], -t[2]))
     return {**best, "weak": score < (1 if len(ref) <= 6 else MIN_SHARED)}
+
+
+def rel_id(md, docs):
+    rel = md.relative_to(docs).with_suffix("")
+    return rel.parent if rel.name == "index" else rel
 
 
 def main(docs):
@@ -95,8 +115,8 @@ def main(docs):
             continue
         topic = title.group(1) if title else md.stem
         pairs = {"ru": allp["ru"][0],
-                 "ae": best_pair(allp["ae"], allp["ru"][0], topic),
-                 "ge": best_pair(allp["ge"], allp["ru"][0], topic)}
+                 "ae": best_pair(allp["ae"], allp["ru"][0], topic, PICKS.get(str(rel_id(md, docs)), {}).get("ae")),
+                 "ge": best_pair(allp["ge"], allp["ru"][0], topic, PICKS.get(str(rel_id(md, docs)), {}).get("ge"))}
         rel = md.relative_to(docs).with_suffix("")
         url = SITE + (str(rel.parent) + "/" if rel.name == "index" else str(rel) + "/")
         items.append({"id": str(rel.parent if rel.name == "index" else rel),

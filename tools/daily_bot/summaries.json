@@ -1,0 +1,42 @@
+{
+ "pozharnaya/avtostoyanki": {
+  "ru": "Выходы с этажа стоянки. Россия: не менее 2 рассредоточенных выходов (один допускается на изолированную рампу с уклоном до 1:6 или в смежный отсек). Грузия: 2 выхода с этажа, при нагрузке 501–1000 человек — 3, более 1000 — 4; механизированной стоянке допускается один. ОАЭ: число выходов определяет UAE FLSC (в портале ⏳); DBC требует не перекрывать выходные двери и пути.",
+  "en": "Exits from a car-park storey. Russia: at least 2 dispersed exits (one is allowed onto an isolated ramp with a gradient of up to 1:6 or into an adjacent compartment). Georgia: 2 exits per storey, 3 for an occupant load of 501–1000 and 4 above 1000; a mechanised car park may have one. UAE: the number of exits is set by the UAE FLSC (⏳ in the portal); the DBC requires that exit doors and routes are not obstructed."
+ },
+ "pozharnaya/metodiki": {
+  "ru": "Как считают высоту. Россия: пожарно-техническая высота — до верхнего этажа (разность отметок проезда пожарных машин и нижней границы открывающегося окна). Грузия: «высотное здание» — занимаемый пол выше 23 м над самым низким уровнем подъезда пожарной машины. Дубай: высота от уровня ворот (GL) до верха оболочки здания, включая купола и технические этажи.",
+  "en": "How height is measured. Russia: fire-technical height — to the top storey (difference between the fire-appliance access level and the lower edge of an openable window). Georgia: a “high-rise building” has an occupied floor more than 23 m above the lowest fire-appliance access level. Dubai: height from gate level (GL) to the top of the building envelope, including domes and mechanical floors."
+ },
+ "pozharnaya/ognestojkost": {
+  "ru": "Огнестойкость. Россия: степень огнестойкости I–V зависит от этажности, класса функциональной опасности, площади отсека (табл. 21 ФЗ-123). Грузия: 5 типов конструкции (I–V); пределы для элементов — табл. 601, для наружных стен — табл. 602 (Пост. № 41). ОАЭ: пределы задаёт UAE FLSC; в DBC, например, эвакуационные лестницы — в огнестойком железобетоне, для малоэтажных допускается блочная кладка на 2 часа.",
+  "en": "Fire resistance. Russia: the degree of fire resistance (I–V) depends on the number of storeys, functional hazard class and compartment area (Table 21 of FZ-123). Georgia: 5 construction types (I–V); limits for elements are in Table 601 and for external walls in Table 602 (Res. No. 41). UAE: limits are set by the UAE FLSC; in the DBC, for example, exit stairways are enclosed in fire-resisting reinforced concrete, with 2-hour blockwork permitted for low-rise buildings."
+ },
+ "pozharnaya/pravovaya-sila": {
+  "ru": "Можно ли отступить от норм. Россия: безопасность считается обеспеченной при выполнении сводов правил либо при допустимом пожарном риске, либо по СТУ, стандарту организации или расчётам. ОАЭ: допускается альтернативное решение, не хуже предписывающих требований; решает уполномоченный орган, доказывает консультант. Грузия: пути отклонений (аналог СТУ) в прочитанных актах не найдены ⏳.",
+  "en": "Can the norms be departed from. Russia: safety is considered ensured if the codes of practice are met, or the fire risk is acceptable, or through STU, an organisation standard or calculations. UAE: an alternative solution is allowed if it is no worse than the prescriptive requirements; the authority decides, the consultant has to prove it. Georgia: no routes for deviations (an analogue of STU) were found in the acts read ⏳."
+ },
+ "pozharnaya/razryvy": {
+  "ru": "Расстояния между зданиями. Россия: по табл. 1 СП 4.13130; для глухих стен можно уменьшить на 20 %, при автоматическом тушении в обоих зданиях — на 50 %. Грузия: расстояние измеряют от фасада до границы участка или оси улицы по нормали к стене; огнестойкость наружных стен жилых зданий — 1 ч при расстоянии менее 9 м. ОАЭ: здание отделяют от соседних участков либо оболочке задают огнестойкость (по UAE FLSC).",
+  "en": "Distances between buildings. Russia: per Table 1 of SP 4.13130; for blank walls the distance can be reduced by 20 %, and by 50 % where both buildings have automatic fire extinguishing. Georgia: the distance is measured from the facade to the plot boundary or street centreline, perpendicular to the wall; fire resistance of external walls of residential buildings is 1 h at a distance below 9 m. UAE: the building is separated from neighbouring plots, or the envelope is given a fire resistance rating (per the UAE FLSC)."
+ },
+ "parkovki/evakuaciya": {
+  "ru": "Эвакуация из стоянок. Россия: в многоэтажной стоянке выше 10 м — не менее 2 выходов на кровлю; марши эвакуационных лестниц не уже 1 м. Грузия: автомобильные пандусы не считаются обязательными путями эвакуации, если есть выход для пешеходов; уклон пандусов не более 1:15. ОАЭ: стоянка не должна перекрывать выходы; число выходов — по UAE FLSC (⏳).",
+  "en": "Evacuation from car parks. Russia: a multi-storey car park taller than 10 m needs at least 2 exits to the roof; flights of escape stairs not narrower than 1 m. Georgia: vehicle ramps are not counted as required means of egress if there is an exit for pedestrians; ramp gradient not steeper than 1:15. UAE: the car park must not obstruct exits; the number of exits is set by the UAE FLSC (⏳)."
+ },
+ "parkovki/vstroennye": {
+  "ru": "Встроенные стоянки. Россия: стоянка — отдельный пожарный отсек; в зданиях Ф1.4 отделение не ниже (R)EI 45, дверь — не ниже EI 30. ОАЭ: стоянка отделена от других функций, нужны вентиляционное и противопожарное отделение (табл. 1.9 UAE FLSC). Грузия: проёмы гаража не должны выходить прямо в спальни; отделение — по п. 508.1 Пост. № 41.",
+  "en": "Built-in car parks. Russia: a car park is a separate fire compartment; in F1.4 buildings the separation is not lower than (R)EI 45 and the door not lower than EI 30. UAE: the car park is separated from other uses, with ventilation and fire separation (Table 1.9 of the UAE FLSC). Georgia: garage openings must not open directly into bedrooms; separation under cl. 508.1 of Res. No. 41."
+ },
+ "parkovki/vysota-rampy": {
+  "ru": "Высота и уклоны. Россия: высота помещения для автомобилей — на 0,2 м больше высоты самого высокого автомобиля, но не менее 2 м. Грузия: свободная высота — не менее 2,15 м. ОАЭ: уклон мест для маломобильных — не более 2 %, общий уклон мест — не более 4 % (высоты в портале ⏳).",
+  "en": "Height and gradients. Russia: the height of rooms for cars is 0.2 m more than the height of the tallest car, but not less than 2 m. Georgia: clear height not less than 2.15 m. UAE: gradient of accessible bays not more than 2 %, overall bay gradient not more than 4 % (heights ⏳ in the portal)."
+ },
+ "parkovki/zashchita": {
+  "ru": "Защита закрытых стоянок. Россия: рампы изолируют на каждом этаже; для подземного этажа — преграды REI (EI) 45, ворота EI 30, тамбур-шлюз не менее 1,5 м с подпором воздуха. Грузия: спринклеры во всём здании, если отсек стоянки больше 1200 м² или стоянка под помещениями других групп (грузовики и автобусы — свыше 500 м²). ОАЭ: закрытые стоянки — с механической вентиляцией (DBC, H.4.12.11).",
+  "en": "Protection of enclosed car parks. Russia: ramps are isolated on each storey; for an underground storey — barriers REI (EI) 45, gates EI 30, an airlock vestibule of at least 1.5 m with air pressurisation. Georgia: sprinklers throughout the building if the car-park compartment exceeds 1200 m² or the car park is below other groups (trucks and buses — above 500 m²). UAE: enclosed car parks have mechanical ventilation (DBC, H.4.12.11)."
+ },
+ "obshchestvennye/lestnitsy": {
+  "ru": "Ступени лестниц. Россия: проступь 0,30 м (допуск 0,28–0,35 м), подступёнок 0,15 м (0,13–0,17 м). ОАЭ: подступёнок 100–180 мм, проступь не менее 280 мм. Грузия: подступёнок 10–18 см, проступь не менее 28 см (для лестниц на путях эвакуации).",
+  "en": "Stair dimensions. Russia: tread 0.30 m (0.28–0.35 m permitted), riser 0.15 m (0.13–0.17 m). UAE: riser 100–180 mm, tread not less than 280 mm. Georgia: riser 10–18 cm, tread not less than 28 cm (for stairs on escape routes)."
+ }
+}
