@@ -19,6 +19,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install mkdocs-material mkdocs-static-i18n
       - run: python -m mkdocs build --strict
+      - name: Индекс для бота-отвечальщика
+        run: python tools/qa_bot/build_index.py docs site/qa-index.json
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
   deploy:

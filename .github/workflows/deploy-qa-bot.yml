@@ -1,0 +1,48 @@
+name: deploy-qa-bot
+# Выкладывает бота-отвечальщика в Cloudflare Workers и подключает вебхук Telegram.
+# Нужны секреты репозитория: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, QA_BOT_TOKEN, ANTHROPIC_API_KEY, QA_WEBHOOK_SECRET, QA_ALLOWED_CHAT_IDS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/qa_bot/worker.js", "tools/qa_bot/wrangler.toml", ".github/workflows/deploy-qa-bot.yml"]
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: Тест поиска
+        run: |
+          pip install mkdocs-material mkdocs-static-i18n >/dev/null
+          python tools/qa_bot/build_index.py docs /tmp/qa-index.json
+          node tools/qa_bot/test_qa.mjs /tmp/qa-index.json
+      - name: Выложить воркер
+        id: d
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: tools/qa_bot
+          secrets: |
+            TELEGRAM_BOT_TOKEN
+            ANTHROPIC_API_KEY
+            WEBHOOK_SECRET
+            ALLOWED_CHAT_IDS
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.QA_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WEBHOOK_SECRET: ${{ secrets.QA_WEBHOOK_SECRET }}
+          ALLOWED_CHAT_IDS: ${{ secrets.QA_ALLOWED_CHAT_IDS }}
+      - name: Подключить вебхук Telegram
+        env:
+          URL: ${{ steps.d.outputs.deployment-url }}
+          TOKEN: ${{ secrets.QA_BOT_TOKEN }}
+          SECRET: ${{ secrets.QA_WEBHOOK_SECRET }}
+        run: |
+          curl -fsS "https://api.telegram.org/bot${TOKEN}/setWebhook" \
+            --data-urlencode "url=${URL}" --data-urlencode "secret_token=${SECRET}" \
+            --data-urlencode 'allowed_updates=["message"]'
