@@ -61,14 +61,14 @@ def best_detail(docs, target, tab, cell):
         return None
     ref_n, ref_w = set(NUM.findall(cell)), BE.stems(cell) - BE.COMMON
     scored = []
-    for p in BE.pairs_of(m.group(1)):
+    for p in BE.pairs_of(m.group(1), tables=True):
         s = 3 * len(ref_n & set(NUM.findall(p["ru"] + " " + p["orig"]))) + len(ref_w & (BE.stems(p["ru"]) - BE.COMMON))
         if BAD.search(p["ru"][:60]):
             s -= 3
         if s >= 2:
             scored.append((s, p))
     scored.sort(key=lambda x: -x[0])
-    return [{"label": p["label"].split(" · ", 1)[-1], "ru": p["ru"], "orig": p["orig"], "lang": p["label"].split(" · ", 1)[0]}
+    return [{"label": p["label"].split(" · ", 1)[-1], "ru": p["ru"], "orig": p["orig"], "table": p.get("table") or [], "lang": p["label"].split(" · ", 1)[0]}
             for _, p in scored[:3]] or None
 
 
