@@ -104,26 +104,66 @@ def pick_row(rows, today=None, index=None):
     return ordered[i % len(ordered)]
 
 
-def format_row(r, scale=1.0):
-    """Строка матрицы портала: Россия — ОАЭ — Грузия, затем то же по-английски."""
+def format_row(r, scale=1.0, lang="ru"):
+    """Строка матрицы портала. lang="ru": по странам — какая именно норма (пункт, формулировка с пояснением), затем краткая сводка;
+    lang="en": то же по-английски (английская сводка и английские оригиналы там, где они есть)."""
     esc = lambda s: html.escape(s, quote=False)
     n = lambda k: int(k * scale)
     names = (("ru", "Россия", "Russia"), ("ae", "ОАЭ (Дубай)", "UAE (Dubai)"), ("ge", "Грузия", "Georgia"))
-    lines = [f"<b>Норма дня · {esc(r['aspect'])}</b>", ""]
-    for k, ru_name, _ in names:
-        name = f'<a href="{r["url"]}#{k}">{ru_name}</a>'
-        lines += [f"<b>{name}</b>", esc(cut(r["ru"][k], n(900))), ""]
-    en = r.get("en")
-    if en:
-        lines += ["<b>English</b>", ""]
-        for k, _, en_name in names:
-            lines += [f"<b>{en_name}</b>", esc(cut(en[k], n(900))), ""]
-    lines += ["Сопоставление — строка сравнительной матрицы портала; перед использованием сверяйте с первоисточником.",
-              f'<a href="{r["url"]}">Открыть тему на портале</a>']
+    ru = lang == "ru"
+    en = r.get("en") or {}
+    if not ru and not en:
+        return None
+    lines = [f"<b>{'Норма дня' if ru else 'Norm of the day'} · {esc(r['aspect'] if ru else en['aspect'])}</b>", ""]
+    for k, ru_name, en_name in names:
+        title = f'<a href="{r["url"]}#{k}">{ru_name if ru else en_name}</a>'
+        lines += [f"<b>{title}</b>"]
+        for d in (r.get("detail") or {}).get(k) or []:
+            if ru:
+                lines += [f"<i>{esc(d['label'])}</i>", esc(cut(d["ru"], n(480)))]
+            elif d["lang"] == "en":  # английский оригинал нормы (ОАЭ)
+                lines += [f"<i>{esc(d['label'])}</i>", esc(cut(d["orig"], n(480)))]
+        lines += [("Коротко: " if ru else "In short: ") + esc(cut((r["ru"] if ru else en)[k], n(520))), ""]
+    lines += ["Сопоставление — строка сравнительной матрицы портала; перед использованием сверяйте с первоисточником."
+              if ru else "Comparison taken from the portal's matrix; check against the primary source before use.",
+              f'<a href="{r["url"]}">{"Открыть тему на портале" if ru else "Open the topic on the portal"}</a>']
     text = "\n".join(lines)
     if len(text) > LIMIT and scale > 0.3:
-        return format_row(r, scale * 0.8)
+        return format_row(r, scale * 0.8, lang)
     return text
+
+
+def row_messages(r):
+    """Русская часть: обзор (коротко по трём странам), затем отдельное сообщение по каждой стране с полными формулировками
+    пунктов (если не помещается — несколько сообщений); в конце — одно английское сообщение."""
+    esc = lambda s: html.escape(s, quote=False)
+    names = (("ru", "Россия"), ("ae", "ОАЭ (Дубай)"), ("ge", "Грузия"))
+    out = []
+    head = [f"<b>Норма дня · {esc(r['aspect'])}</b>", "", "<b>Коротко по странам</b>"]
+    for k, name in names:
+        head += [f'<b><a href="{r["url"]}#{k}">{name}</a></b>', esc(cut(r["ru"][k], 700)), ""]
+    head += ["Дальше — по каждой стране пункты нормы с формулировками."]
+    out.append("\n".join(head))
+    for k, name in names:
+        title = f'<b><a href="{r["url"]}#{k}">{name}</a> — {esc(r["aspect"])}</b>'
+        blocks = []
+        for d in (r.get("detail") or {}).get(k) or []:
+            blocks.append(f"<i>{esc(d['label'])}</i>\n{esc(cut(d['ru'], 1500))}")
+        if not blocks:
+            blocks = ["Подробной выдержки по этой теме на вкладке страны пока нет — смотрите краткую сводку выше и страницу портала."]
+        cur = [title, ""]
+        for b in blocks:
+            if len("\n".join(cur + [b])) > LIMIT - 300 and len(cur) > 2:
+                out.append("\n".join(cur))
+                cur = [title + " (продолжение)", ""]
+            cur += [b, ""]
+        cur.append(f'<a href="{r["url"]}#{k}">Открыть вкладку «{name}» на портале</a>')
+        out.append("\n".join(cur))
+    out[-1] += "\n\nСопоставление — по теме страницы портала; перед использованием сверяйте с первоисточником."
+    en = format_row(r, lang="en")
+    if en:
+        out.append(en)
+    return out
 
 
 def send(text):
@@ -143,12 +183,15 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--index", type=int)
     a = ap.parse_args()
-    text = format_row(pick_row(json.loads(ROWS.read_text(encoding="utf-8")), index=a.index))
-    if a.dry_run:
-        print(text)
-    else:
-        send(text)
-        print("отправлено")
+    row = pick_row(json.loads(ROWS.read_text(encoding="utf-8")), index=a.index)
+    texts = row_messages(row)
+    for text in texts:
+        if a.dry_run:
+            print(text + "\n" + "=" * 40)
+        else:
+            send(text)
+    if not a.dry_run:
+        print("отправлено:", len(texts))
 
 
 if __name__ == "__main__":

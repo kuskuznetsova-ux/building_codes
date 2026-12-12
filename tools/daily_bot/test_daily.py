@@ -24,9 +24,18 @@ class Rows(unittest.TestCase):
         for r in ROWS:
             t = daily.format_row(r)
             self.assertLessEqual(len(t), daily.LIMIT)
+            if "en" in r:
+                self.assertLessEqual(len(daily.format_row(r, lang="en")), daily.LIMIT)
             for w in ("Россия", "ОАЭ", "Грузия"):
                 self.assertIn(w, t)
             self.assertNotIn("⏳ не", r["ru"]["ru"][:3])
+
+    def test_row_messages_fit_and_cover_countries(self):
+        for r in ROWS:
+            msgs = daily.row_messages(r)
+            self.assertGreaterEqual(len(msgs), 4)
+            for m in msgs:
+                self.assertLessEqual(len(m), daily.LIMIT)
 
     def test_rows_rotate_and_have_english(self):
         a, b = daily.pick_row(ROWS, index=0), daily.pick_row(ROWS, index=1)

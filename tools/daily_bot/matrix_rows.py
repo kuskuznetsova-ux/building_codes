@@ -2,6 +2,8 @@
 """Строки сравнительных матриц портала (Россия — ОАЭ — Грузия) для «Нормы дня».
 Берём ту же строку, что на портале, русскую и (если есть .en.md) английскую."""
 import glob, os, re, json, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_examples as BE
 
 SKIP = ("normy/", "bim/", "sravnenie/", "stadii/", "gradostroitelstvo/")
 SITE = "https://kuskuznetsova-ux.github.io/building_codes/"
@@ -43,6 +45,33 @@ def filled(c):
     return len(c) > 25 and not c.startswith("⏳")
 
 
+NUM = re.compile(r"\d+(?:[.,]\d+)?")
+BAD = re.compile(r"исключени|определени|^\s*пояснение", re.I)
+
+
+def best_detail(docs, target, tab, cell):
+    """До трёх самых подходящих к ячейке цитат вкладки страны на странице темы (метка, русский текст, оригинал)."""
+    f = os.path.join(docs, target + ".md")
+    if not os.path.exists(f):
+        return None
+    src = open(f, encoding="utf-8").read()
+    names = {"ru": "Россия", "ae": "ОАЭ", "ge": "Грузия"}
+    m = re.search(r'=== "' + names[tab] + r'[^"]*"\n(.*?)(?=\n=== "|\Z)', src, re.S)
+    if not m:
+        return None
+    ref_n, ref_w = set(NUM.findall(cell)), BE.stems(cell) - BE.COMMON
+    scored = []
+    for p in BE.pairs_of(m.group(1)):
+        s = 3 * len(ref_n & set(NUM.findall(p["ru"] + " " + p["orig"]))) + len(ref_w & (BE.stems(p["ru"]) - BE.COMMON))
+        if BAD.search(p["ru"][:60]):
+            s -= 3
+        if s >= 2:
+            scored.append((s, p))
+    scored.sort(key=lambda x: -x[0])
+    return [{"label": p["label"].split(" · ", 1)[-1], "ru": p["ru"], "orig": p["orig"], "lang": p["label"].split(" · ", 1)[0]}
+            for _, p in scored[:3]] or None
+
+
 def build(docs="docs"):
     out = []
     for f in sorted(glob.glob(os.path.join(docs, "**", "*.md"), recursive=True)):
@@ -70,6 +99,7 @@ def build(docs="docs"):
             item = {"id": f"{rel}#{n}", "page": rel, "aspect": aspect, "target": target,
                     "url": SITE + target + "/",
                     "ru": {k: clean(r[i]) for k, i in zip(("ru", "ae", "ge"), ix)}}
+            item["detail"] = {k: best_detail(docs, target, k, item["ru"][k]) for k in ("ru", "ae", "ge")}
             if en_hdr and len(en_rows) == len(rows):
                 ej = [col(en_hdr, "Russia"), col(en_hdr, "UAE"), col(en_hdr, "Georgia")]
                 if None not in ej:
