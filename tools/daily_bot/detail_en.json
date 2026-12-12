@@ -1,0 +1,292 @@
+{
+ "88902cf905": {
+  "en": "The code is for designing public, residential and industrial buildings that give people with disabilities and other reduced-mobility groups (MGN) equal living conditions on the principle of universal design. It applies to public buildings with open access. It does not apply to privately owned single-family houses."
+ },
+ "71aa6efb2c": {
+  "en": "The design and construction of buildings and structures accessible to persons with disabilities shall comply with these rules and ICC A117."
+ },
+ "104f13ef6f": {
+  "en": "Buildings and structures (except individual housing) shall be designed and built so that the conditions set by Georgian legislation for persons with disabilities are met."
+ },
+ "a82616e1c6": {
+  "en": "Temporary or permanent places, buildings, structures, facilities, elements and spaces shall be accessible to persons with disabilities."
+ },
+ "afd36e056b": {
+  "en": "The number of storeys and the maximum height of a public building are set in the design brief, taking into account: fire-safety requirements; sanitary and epidemiological requirements; the limiting parameters of permitted construction for the territorial zone (where set by the development rules). The fire requirements for the height and number of storeys of public buildings are in subsection 6.7 of SP 2.13130.2020."
+ },
+ "a2be99a917": {
+  "en": "The code applies to the design of public buildings and structures in new construction, reconstruction and major repair, including a change of function. The requirements also apply to public-use premises built into residential buildings and other facilities that meet the sanitary and epidemiological requirements for public buildings."
+ },
+ "15d5fe2452": {
+  "en": "Sleeping rooms are placed: no higher than the first floor in day-care organisations for children aged 7–18; no higher than the second floor in summer organisations for children's temporary stay; no higher than the third floor in dormitories of vocational educational organisations and boarding-school sleeping blocks. Safety zones for MGN are designed under SP 59.13330 and SP 1.13130.2020."
+ },
+ "3214dc6bea": {
+  "en": "Business group SK (equivalent to Business in the IBC): use of a building, structure or part of one for office, professional or service activity, including the keeping of records and accounts (the list that follows in the clause, e.g. outpatient clinics, is not included in the quotation)."
+ },
+ "977b200ce9": {
+  "en": "Stair treads in stairs used constantly by visitors are 0.3 m (0.28–0.35 m permitted), risers 0.15 m (0.13–0.17 m permitted). Steps are even, without projections, with a rough surface; the step nosing is rounded with a radius of not more than 0.05 m; steps with different dimensions within one flight are not allowed. Flight gradient: for visitors on above-ground floors — 1:2; to basements and semi-basements, to the attic, and for stairs not used by visitors — not more than 1:1.5; for a second stair not in constant use in buildings with lifts — not more than 1:1. The width of stair landings is not less than the flight width; an intermediate landing in a straight flight is not less than 1 m."
+ },
+ "c78cebf4d7": {
+  "en": "Stair width is determined under cl. 1005.1 but may not be less than 1.1 m (exceptions — e.g. for stairs with an occupant load below 50 the width is at least 90 cm — are not included in the quotation)."
+ },
+ "f305fda970": {
+  "en": "Riser height — not more than 18 cm and not less than 10 cm (measured vertically between the nosings of adjacent treads). Tread depth of a rectangular step — not less than 28 cm (measured horizontally between the vertical planes of the most projecting parts of adjacent treads, at a right angle to the tread nosing)."
+ },
+ "cd67555bfb": {
+  "en": "Above stairs there must be a clear headroom of not less than 2.05 m, measured vertically from the line connecting the nosings of the treads."
+ },
+ "70a7135425": {
+  "en": "The code applies to the design of buildings, structures, sites and premises for parking (storage) of cars, minibuses and other motor and bicycle vehicles, and of personal mobility devices. It does not apply to garages with running repair and maintenance (other than washing), to parking for vehicles with a permitted maximum mass above 3.5 t, to parking for vehicles running on hydrogen and liquefied natural gas, or to parking for carrying explosive, toxic and radioactive substances."
+ },
+ "934ab8b544": {
+  "en": "An above-ground closed car park is a car park with external enclosing structures. An above-ground open car park is one in which openings make up at least 50 % of the area of the external enclosure surface on each tier (storey), the rest being parapets."
+ },
+ "9faa3c6183": {
+  "en": "For natural ventilation the structure shall have evenly distributed openings on at least two external sides: the area of openings in the external walls on each level — not less than 20 % of the wall area over the perimeter, and the total length of openings — not less than 40 % of the perimeter."
+ },
+ "a1a1c4f358": {
+  "en": "Ramps: the longitudinal gradient of straight ramps along the axis of the traffic lane in closed unheated and open car parks — not more than 18 %, of curved ones — not more than 13 %, of combined ones — straight sections up to 18 % and curved up to 13 %; the longitudinal gradient of open (not protected from precipitation) ramps — not more than 10 %. With heating or other measures preventing icing, the gradient of open ramps is as for closed ones."
+ },
+ "869afe787d": {
+  "en": "The height of car-storage rooms, and the distance from the floor to the underside of projecting structures, services or suspended equipment where vehicles pass, and the height above ramps and gates, shall be 0.2 m more than the height of the tallest vehicle, but not less than 2 m. The classes of vehicles to be accommodated are given in the design brief. The headroom of passages on escape routes is not less than 2 m."
+ },
+ "a1cef92405": {
+  "en": "The gradient of sloping intermediate floors — not more than 6 %."
+ },
+ "06cac24e63": {
+  "en": "Vehicle ramps are not required means of egress where a pedestrian exit is provided. The gradient of ramps used for spiral traffic and as parking spaces — not more than 1:15 (6.67 %)."
+ },
+ "2a46cf12cc": {
+  "en": "Clear height at each floor level in vehicle and pedestrian areas — not less than 2.15 m. Van-accessible areas (with access for persons with disabilities) shall comply with cl. 1106.5."
+ },
+ "f45e6ec09e": {
+  "en": "Car parks may be built into buildings of other functional fire-hazard classes (except F1.1 and F4.1, and F5 categories A and B), of fire-resistance degrees I and II and classes C0 and C1; car parks (including mechanised ones) are formed as a separate fire compartment by fire barriers with fire resistance not less than that of the building. Attached car parks are separated by type-1 fire walls; in F1.4 buildings — by type-2 walls or type-1 partitions. In F1.4 buildings a built-in car park is separated by structures not lower than (R)EI 45; the door between the car park and living rooms is a fire door not lower than EI 30 (with seals and self-closing) and does not open directly into a bedroom."
+ },
+ "9e6fa81688": {
+  "en": "For built-in or attached car parks, communication with the public part of the building within a floor is through type-1 airlocks with air pressurisation in a fire."
+ },
+ "3bf2cb81e3": {
+  "en": "Parking garages are separated from rooms of other use (mixed groups) under cl. 508.1."
+ },
+ "7bcc23586c": {
+  "en": "Openings of a parking garage shall not open directly into sleeping rooms."
+ },
+ "82addfb237": {
+  "en": "A parking garage and any room with fuel-fired equipment shall be connected by a vestibule with separation through two doors (exception: one door is allowed if the ignition source in the equipment is at least 4.6 m above the floor)."
+ },
+ "aa8348729b": {
+  "en": "In closed car parks, ramps common to two or more floors are isolated on each floor from the storage, maintenance and repair areas by fire barriers, gates (doors) and airlocks supplied with air in a fire, per Table 6.1: underground floor — walls (partitions) REI (EI) 45, gates (doors) EI 30, airlock deep enough to open the gate but not less than 1.5 m; above ground — REI (EI) 15, EI 15, no airlock required."
+ },
+ "eafc297c0b": {
+  "en": "In underground car-park buildings with two or more underground floors, exits from the underground floors to stairwells and lifts are provided through floor-by-floor type-1 airlocks with air pressurisation in a fire. Finishes of walls and ceilings of an underground car park are of materials of combustibility group G1 or better."
+ },
+ "82e8a855da": {
+  "en": "An automatic sprinkler system shall be provided throughout the building classed as an enclosed parking garage (cl. 406.4): if the car-park fire compartment exceeds 1200 m² or the enclosed car park is located beneath other groups (exception: beneath group SC-3)."
+ },
+ "56f46b919a": {
+  "en": "Sprinklers are installed in buildings for parking commercial trucks or buses if the fire compartment exceeds 500 m²."
+ },
+ "6164dbcae4": {
+  "en": "An enclosed parking garage is equipped with a sprinkler system under cl. 903.2.10."
+ },
+ "5a5218d9c9": {
+  "en": "b) the transverse gradient of ramps — not more than 6 %; c) on ramps with pedestrian traffic — a footway at least 0.8 m wide with a kerb at least 0.1 m high; d) the ramp transition geometry is determined graphically taking into account ground clearance, approach and departure angles and wheelbase by vehicle class (Annex A); e) the minimum carriageway width of ramps — straight and curved — 3.5 m (in constrained conditions on straight sections not less than 3 m if conditions are met); f) the minimum width of entry and exit lanes at the ramp — graphically by vehicle class; g) the minimum outer radius of curved sections — 7.4 m."
+ },
+ "30b9ee4d6e": {
+  "en": "The number of ramps and entrances/exits is set according to the number of cars on all floors except the first (for underground car parks — on all floors), taking into account the operating regime, design traffic intensity and layout. Type and number of ramps by number of cars: a) up to 100 — one single-lane ramp with appropriate signalling or one two-lane ramp; b) up to 1000 — one or two two-lane or two or three single-lane ramps; c) over 1000 — two or three two-lane ramps or an equivalent combination."
+ },
+ "0dbbc281e7": {
+  "en": "Vehicle barriers at least 85 cm high are installed at the end of traffic lanes and parking spaces where the vertical distance to the ground or to the surface directly below exceeds 30 cm (exception: not required in vehicle storage areas of open garages with mechanical delivery)."
+ },
+ "7964d5d8e7": {
+  "en": "From each floor of a car-park fire compartment (except mechanised car parks) there should, as a rule, be at least two dispersed exits — to the outside, into stairwells or onto a Type 3 stair. If there are not more than five parking spaces on the floor, one exit may be provided. Where there are two or more exits, one of them may lead onto a ramp (gradient not more than 1:6, with a footway at least 0.8 m wide on one side) or into an adjacent fire compartment; a ramp connecting two or more floors shall be isolated. The distance from the parking place to an exit in an adjacent compartment — per Table 19."
+ },
+ "b430edf788": {
+  "en": "Common stairwells that link a built-in car park with parts of the building of another use (including the lobby) may not be used for the evacuation of people."
+ },
+ "3aac47e63e": {
+  "en": "With two or more underground floors, exits to stairwells are through floor-by-floor type-1 airlocks with air pressurisation (into the airlock or into the stairwell). In single-storey underground car parks ordinary stairwells with an exit to the outside are permitted."
+ },
+ "ab0cc60c69": {
+  "en": "With an occupant load on a floor or roof of 501 to 1000 persons (inclusive) — three exits (or stairs/ramps) that also serve other floors; with a load above 1000 — four."
+ },
+ "f7f9312a86": {
+  "en": "Each floor or occupied roof shall be served by two exits (or two stairs or ramps) if one of the following applies: (1) the occupant load or the number of dwelling units exceeds the values of Table 1021.2(1) or 1021.2(2); (2) the travel distance to the exit exceeds the values of those tables (cl. 1016.1); (3) on a roof — a helipad."
+ },
+ "4c6dd67ed5": {
+  "en": "The class of structural fire hazard (C0–C3) is determined by the number of storeys, the functional hazard class, the compartment area and the hazard of technological processes. The fire-resistance degree (I–V) — under part 1 of the same article (see topic 4)."
+ },
+ "ef3f9608ad": {
+  "en": "Class F1 — buildings for permanent residence and temporary stay of people: F1.1 — kindergartens, boarding schools, hospitals; F1.2 — hotels, dormitories (other than apartment type); F1.3 — apartment buildings and apartment-type dormitories; F1.4 — single-family and semi-detached houses. The article then goes on to F2–F5."
+ },
+ "2a72049ff2": {
+  "en": "The height and area of a building shall not exceed the limits in Table 503 for the construction type (cl. 602) and the use group (cl. 302), taking into account the stated modifications. Each part of a building separated by one or more fire walls (cl. 706) is treated as a separate building."
+ },
+ "ad861fef69": {
+  "en": "Risk classes I–V — for the building permit and acceptance; thresholds by area, height etc. — in Annex 1 to Res. No. 255 (the table could not be parsed reliably ⏳; class IV — in particular buildings above 22 m or with an area above 6000 m²: check against the PDF)."
+ },
+ "a0081fc48d": {
+  "en": "Residential group SC-2: a residential group with sleeping units or more than two dwelling units where occupants are mainly permanent. Includes, among others, apartment buildings."
+ },
+ "ddb09953d1": {
+  "en": "Building height (for fire purposes) — the height of the top floor (not counting the top technical floor), determined as the maximum difference between the level of the fire-engine access road and the lower edge of an openable window in the external wall; where there are no openable windows — the half-sum of the floor and ceiling levels of the floor."
+ },
+ "88309f2bb3": {
+  "en": "The fire separation distance between buildings is the smallest clear distance between external walls or other enclosing structures; if combustible elements project more than 1 m, the distance is measured from them."
+ },
+ "3e71b68df8": {
+  "en": "The limiting distance from the farthest point of a room to the nearest escape exit is measured along the axis of the escape route and depends on the F class, the hazard category, the number of people, the geometry, the structural fire-hazard class and the fire-resistance degree."
+ },
+ "b31ee17825": {
+  "en": "A high-rise building is a building whose occupied floor is located more than 23 m above the lowest level of fire-engine access."
+ },
+ "b37d3c4548": {
+  "en": "Building height — the vertical distance from ground level to the average height of the highest roof surface."
+ },
+ "a39750a1b7": {
+  "en": "For determining the class, building height is counted from the lowest foundation level to the highest level of the design surface of the building (for a structure — to its highest point)."
+ },
+ "b762eb455c": {
+  "en": "Fire safety is considered ensured if the requirements of the law are met together with one of the following: (1) the normative fire-safety documents (codes of practice etc.) are complied with; (2) fire risk does not exceed the permissible level; (3) special technical conditions (STU), agreed in the established manner, are met; (4) an organisation standard, agreed in the established manner, is met; (5) studies, calculations and/or tests confirm safety. So an SP is not the only route: deviations are possible through STU, risk or calculation."
+ },
+ "cc4c9830fd": {
+  "en": "The expert assessment of the detailed architectural design (classes III–IV) includes checking against Res. No. 41: use and occupant load, construction types, height and area, exits, stair capacity, accessibility, external walls, roof, fire barriers, fire protection systems, water supply, etc."
+ },
+ "46eb22e8db": {
+  "en": "Buildings are designed and built so that in a fire strength and stability are retained, the spread of fire and smoke inside the building and to neighbouring buildings is minimal, and safe evacuation and the possibility of firefighting and rescue are ensured."
+ },
+ "7c11b180b6": {
+  "en": "At least two exits are needed if the flat area on a section floor exceeds 500 m². With one exit, flats above 15 m must also have an emergency exit."
+ },
+ "e8326c79e4": {
+  "en": "At 500–550 m² one exit is allowed: up to 28 m — into an ordinary stairwell with addressable alarm in the hallways; above 28 m — only into a smoke-free stairwell of type N1 with an addressable alarm or automatic fire suppression."
+ },
+ "4bbac81f92": {
+  "en": "Floors with one exit for SC-2: basement and floors 1–3 — not more than 4 dwelling units per floor and a travel distance to the exit of not more than 38 m; from the 4th floor one exit is not allowed. Footnote: the building is fully equipped with sprinklers and emergency openings for escape/rescue (cl. 1029).",
+  "table": [
+   "Below ground level, floors 1, 2 and 3: group SC-2 · max. number of dwelling units 4 dwelling units · max. travel distance 38 m",
+   "Fourth floor and above: group SC-2 · max. number of dwelling units not permitted"
+  ]
+ },
+ "ea02679e04": {
+  "en": "Corridor in a residential section: not less than 1.4 m where the length between stairs (or an end wall and a stair) is up to 40 m, and not less than 1.6 m where longer; gallery — not less than 1.2 m."
+ },
+ "16456b47e1": {
+  "en": "Horizontal escape routes: not less than 1.2 m if more than 50 people escape along them; 0.7 m — to single workplaces; 1.0 m — in all other cases."
+ },
+ "663cf28a8c": {
+  "en": "Escape exits, as a rule, not less than 0.8 m wide."
+ },
+ "ee804ae5c4": {
+  "en": "Stair width is determined under cl. 1005.1, but may not be less than 1.1 m (for stairs with an occupant load below 50 — not less than 0.9 m)."
+ },
+ "fa61727ca4": {
+  "en": "Minimum corridor width: 1.2 m in general; 0.9 m where the occupant load is below 50 and within a dwelling unit.",
+  "table": [
+   "Any building not on the list — 1.2 m",
+   "Required occupant capacity below 50 — 90 cm",
+   "Within a dwelling unit — 90 cm"
+  ]
+ },
+ "1d58b331e9": {
+  "en": "To calculate the capacity of stairs, the occupant load (number of people) is multiplied by a factor of 7.6 mm per person."
+ },
+ "23e8fd07ec": {
+  "en": "The permitted height of apartment buildings (F1.3) and the floor area within a fire compartment are determined by Table 6.8, depending on the fire-resistance degree and the structural fire-hazard class."
+ },
+ "87ffb81e21": {
+  "en": "Table 6.8 of SP 2.13130.2020 (with amendments 1, 2): permitted height of apartment buildings (F1.3) and floor area within a fire compartment. For degrees IV and V the original shows 5 and 3 in the height column (storeys?) and two rows in the area column — read the correspondence of values from the original table ⏳.",
+  "table": [
+   "I: structural fire-hazard class C0 · permitted building height, m 75 · floor area within a fire compartment, m² 2500",
+   "II: class C0 · height, m 50 · area, m² 2500",
+   "II: class C1 · height, m 28 · area, m² 2200",
+   "III: class C0 · height, m 28 · area, m² 1800",
+   "III: class C1 · height, m 15 · area, m² 1800",
+   "IV: class C0 · height 5 / 3 storeys · area, m² 1000 / 1400",
+   "IV: class C1 · height 5 / 3 storeys · area, m² 800 / 1200",
+   "IV: class C2 · height 5 / 3 storeys · area, m² 500 / 900",
+   "V: class not regulated · height 5 / 3 storeys · area, m² 500 / 800"
+  ]
+ },
+ "0d3eb02ad3": {
+  "en": "The fire-resistance degree depends on the number of storeys, the functional fire-hazard class, the fire-compartment area and the hazard of technological processes. The correspondence of fire-resistance degree and fire-resistance ratings of structures is given in Table 21 of the annex to the law (reproduced below)."
+ },
+ "5dc6212e6c": {
+  "en": "Each new, rebuilt, extended or enlarged building shall belong to one of five construction types (cl. 602.2–602.5). Fire-resistance ratings of elements — not less than those in Table 601, of external walls — in Table 602."
+ },
+ "6d6b3cf35c": {
+  "en": "Minimum fire-resistance ratings, h (footnotes of Table 601 omitted: reductions are allowed, e.g. with sprinklers). Additional reductions are allowed for high-rise buildings (cl. 403.2.1).",
+  "table": [
+   "Primary structural frame: IA 3 · IB 2 · IIA 1 · IIB 0 · IIIA 1 · IIIB 0 · VA 1 · VB 0",
+   "Floor construction: IA 2 · IB 2 · IIA 1 · IIB 0 · IIIA 1 · IIIB 0 · VA 1 · VB 0",
+   "Roof construction: IA 1½ · IB 1 · IIA 1 · IIB 0 · IIIA 1 · IIIB 0 · VA 1 · VB 0"
+  ]
+ },
+ "aadd195aa5": {
+  "en": "In residential buildings of fire-resistance degrees I–III, sections are separated by type-2 fire walls or partitions not lower than type 1; walls and partitions separating common corridors — not less than EI 45; non-load-bearing walls and partitions between flats — not less than EI 30 and class K0."
+ },
+ "790ac89fb4": {
+  "en": "Walls separating dwelling units, and dwelling or sleeping units of other groups in the same building, are built as fire partitions under cl. 708."
+ },
+ "0844aebebe": {
+  "en": "Floors between dwelling units in the same building (and between dwelling and other groups) are built as horizontal barriers under cl. 711."
+ },
+ "1a02240613": {
+  "en": "The fire-resistance rating of fire partitions — not less than 1 hour."
+ },
+ "53f7213cfe": {
+  "en": "For blank walls of buildings of fire-resistance degrees I–IV, classes C0 and C1, with finishes and roofing not lower than G1/RP1, the distances may be reduced by 20 %."
+ },
+ "37006e8136": {
+  "en": "For buildings of fire-resistance degrees I–II, class C0, the distances may be reduced by 50 % if each building is equipped with automatic fire-suppression systems."
+ },
+ "9b34bcf02d": {
+  "en": "The minimum fire separation distances between residential and public buildings are set by Table 1 (reproduced below), taking into account cl. 4.4–4.13."
+ },
+ "ddfc23570f": {
+  "en": "The fire separation distance is measured from the facade to the nearest point of the site boundary, the axis of a street, dead end or public road, or to a conditional line between two buildings on the same site — normal to the wall surface."
+ },
+ "eb89c8fbf8": {
+  "en": "Summary for the column of residential groups: up to 3 m — 1 h for all types; 3–9 m — 0 h for types IIB and VB and 1 h for the others; from 9 m — 0 h.",
+  "table": [
+   "X < 1.5: construction type all · fire resistance (h) 1",
+   "1.5 ≤ X < 3: construction type all · fire resistance (h) 1",
+   "3 ≤ X < 9: construction type IIB, VB · fire resistance (h) 0",
+   "3 ≤ X < 9: construction type others · fire resistance (h) 1",
+   "X ≥ 9: construction type all · fire resistance (h) 0"
+  ]
+ },
+ "e92fd7ab33": {
+  "en": "In buildings of fire-resistance degrees I–III (except low-rise houses up to three storeys), the external surfaces of external walls may not be finished with materials of combustibility groups G2–G4, and facade systems must not spread fire."
+ },
+ "ac0689bbe8": {
+  "en": "External walls of Type I, II, III or IV buildings more than 12 m above ground level that contain a combustible water-resistive barrier are tested to NFPA 285 and shall meet the acceptance criteria of that standard."
+ },
+ "8b3d3c8a36": {
+  "en": "External walls shall have the minimum fire resistance required by the various sections of the rules and have openings protected under Ch. 7."
+ },
+ "5af250c0d9": {
+  "en": "Closed car parks, underground and above ground, of 2 or more storeys are protected by automatic fire suppression regardless of area. For single-storey above-ground car parks (cl. 4.1.2) the threshold depends on fire-resistance degree: for C0 (degrees I–III) — from 7000 m², for C1 — from 3600 m², etc."
+ },
+ "9d4713fef1": {
+  "en": "Open parking garages are built of Type I, II or IV construction; for vehicle barriers see cl. 406.4.3."
+ },
+ "e3c76b8ad2": {
+  "en": "A high-rise building is a residential building of class F1.3 with a height (per cl. 3.1 of SP 1.13130) of more than 75 m, or another public building with a height of more than 50 m."
+ },
+ "4b29c43ffd": {
+  "en": "SP 477 sets fire requirements for buildings and complexes of class F1.3 (housing) with a height of more than 75 m and for buildings of other classes above 50 m."
+ },
+ "8d14bc3691": {
+  "en": "The code is applied in designing residential buildings and complexes above 75 m, public buildings above 50 m, and multifunctional buildings in which public premises are located at a height of more than 50 m."
+ },
+ "3a2fc1e8c7": {
+  "en": "Buildings with an occupied floor more than 37 m above the lowest level of fire-engine access — lifts accessible to fire services are required (more in the topic «Fire lifts»)."
+ },
+ "0dd29d6e59": {
+  "en": "Apartment high-rise residential buildings of group SC more than 30 m above ground level shall be fully equipped with a sprinkler system."
+ },
+ "e0020d890d": {
+  "en": "A high-rise building is a building with a height (determined under SP 1.13130) of more than 75 m."
+ }
+}
