@@ -1,10 +1,10 @@
-// Словарный бот: раз в день одна тема и один термин из зашифрованной базы.
+// Словарный бот: раз в день одна тема и 10 терминов из зашифрованной базы.
 // Секреты GitHub: SLOVAR_BOT_TOKEN, SLOVAR_KEY, чат: SLOVAR_CHAT_ID (или DAILY_CHAT_ID).
 // DRY_RUN=1 только печатает сообщение.
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 
 const SITE = "https://kuskuznetsova-ux.github.io/building_codes/slovar.html";
-const TERMS_PER_DAY = 1;
+const TERMS_PER_DAY = 10;
 
 function load(key) {
   const raw = fs.readFileSync(path.join(__dirname, "data.enc"));
@@ -42,9 +42,9 @@ function message(db, day) {
   const words = [];
   for (let k = 0; k < TERMS_PER_DAY; k++) {
     const t = pick(terms, day * TERMS_PER_DAY + k);
-    words.push(`🔤 <b>${esc(t[0])}</b>\n${esc(t[1])}\n<i>${esc(t[2])}</i>`);
+    words.push(`${k + 1}. <b>${esc(t[0])}</b>: ${esc(t[1])}`);
   }
-  return `${theme(db, day)}\n\n———\n${words.join("\n\n")}\n\n<a href="${SITE}">Открыть словарь</a>`;
+  return `${theme(db, day)}\n\n———\n🔤 <b>Термины дня</b>\n${words.join("\n")}\n\n<a href="${SITE}">Открыть словарь</a>`;
 }
 
 async function main() {
