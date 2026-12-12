@@ -133,6 +133,39 @@ def format_row(r, scale=1.0, lang="ru"):
     return text
 
 
+def row_messages(r):
+    """Русская часть: обзор (коротко по трём странам), затем отдельное сообщение по каждой стране с полными формулировками
+    пунктов (если не помещается — несколько сообщений); в конце — одно английское сообщение."""
+    esc = lambda s: html.escape(s, quote=False)
+    names = (("ru", "Россия"), ("ae", "ОАЭ (Дубай)"), ("ge", "Грузия"))
+    out = []
+    head = [f"<b>Норма дня · {esc(r['aspect'])}</b>", "", "<b>Коротко по странам</b>"]
+    for k, name in names:
+        head += [f'<b><a href="{r["url"]}#{k}">{name}</a></b>', esc(cut(r["ru"][k], 700)), ""]
+    head += ["Дальше — по каждой стране пункты нормы с формулировками."]
+    out.append("\n".join(head))
+    for k, name in names:
+        title = f'<b><a href="{r["url"]}#{k}">{name}</a> — {esc(r["aspect"])}</b>'
+        blocks = []
+        for d in (r.get("detail") or {}).get(k) or []:
+            blocks.append(f"<i>{esc(d['label'])}</i>\n{esc(cut(d['ru'], 1500))}")
+        if not blocks:
+            blocks = ["Подробной выдержки по этой теме на вкладке страны пока нет — смотрите краткую сводку выше и страницу портала."]
+        cur = [title, ""]
+        for b in blocks:
+            if len("\n".join(cur + [b])) > LIMIT - 300 and len(cur) > 2:
+                out.append("\n".join(cur))
+                cur = [title + " (продолжение)", ""]
+            cur += [b, ""]
+        cur.append(f'<a href="{r["url"]}#{k}">Открыть вкладку «{name}» на портале</a>')
+        out.append("\n".join(cur))
+    out[-1] += "\n\nСопоставление — по теме страницы портала; перед использованием сверяйте с первоисточником."
+    en = format_row(r, lang="en")
+    if en:
+        out.append(en)
+    return out
+
+
 def send(text):
     token, chat = os.environ["DAILY_BOT_TOKEN"], os.environ["DAILY_CHAT_ID"]
     body = json.dumps({"chat_id": chat, "text": text, "parse_mode": "HTML",
@@ -151,7 +184,7 @@ def main():
     ap.add_argument("--index", type=int)
     a = ap.parse_args()
     row = pick_row(json.loads(ROWS.read_text(encoding="utf-8")), index=a.index)
-    texts = [x for x in (format_row(row, lang="ru"), format_row(row, lang="en")) if x]  # русский и английский — двумя сообщениями
+    texts = row_messages(row)
     for text in texts:
         if a.dry_run:
             print(text + "\n" + "=" * 40)

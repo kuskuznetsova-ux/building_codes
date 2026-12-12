@@ -50,7 +50,7 @@ BAD = re.compile(r"исключени|определени|^\s*пояснени�
 
 
 def best_detail(docs, target, tab, cell):
-    """До двух самых подходящих к ячейке цитат вкладки страны на странице темы (метка, русский текст, оригинал)."""
+    """До трёх самых подходящих к ячейке цитат вкладки страны на странице темы (метка, русский текст, оригинал)."""
     f = os.path.join(docs, target + ".md")
     if not os.path.exists(f):
         return None
@@ -69,7 +69,7 @@ def best_detail(docs, target, tab, cell):
             scored.append((s, p))
     scored.sort(key=lambda x: -x[0])
     return [{"label": p["label"].split(" · ", 1)[-1], "ru": p["ru"], "orig": p["orig"], "lang": p["label"].split(" · ", 1)[0]}
-            for _, p in scored[:2]] or None
+            for _, p in scored[:3]] or None
 
 
 def build(docs="docs"):
