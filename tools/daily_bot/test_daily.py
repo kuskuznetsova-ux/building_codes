@@ -24,6 +24,8 @@ class Rows(unittest.TestCase):
         for r in ROWS:
             t = daily.format_row(r)
             self.assertLessEqual(len(t), daily.LIMIT)
+            if "en" in r:
+                self.assertLessEqual(len(daily.format_row(r, lang="en")), daily.LIMIT)
             for w in ("Россия", "ОАЭ", "Грузия"):
                 self.assertIn(w, t)
             self.assertNotIn("⏳ не", r["ru"]["ru"][:3])
