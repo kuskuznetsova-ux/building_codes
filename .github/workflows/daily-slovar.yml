@@ -1,0 +1,25 @@
+name: daily-slovar
+
+on:
+  schedule:
+    # GitHub запускает расписание с задержкой в несколько часов, поэтому ставим вечер по UTC
+    - cron: "17 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Тема и термин дня
+        env:
+          SLOVAR_BOT_TOKEN: ${{ secrets.SLOVAR_BOT_TOKEN }}
+          SLOVAR_CHAT_ID: ${{ secrets.SLOVAR_CHAT_ID || secrets.DAILY_CHAT_ID }}
+          SLOVAR_KEY: ${{ secrets.SLOVAR_KEY }}
+        run: node tools/slovar_bot/send.js
