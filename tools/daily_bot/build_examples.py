@@ -60,20 +60,45 @@ def flat_table(text):
     return "\n".join(out)
 
 
-def pairs_of(block):
+def table_lines(text):
+    """(текст без таблиц, читаемые строки таблицы): «подпись: колонка значение · колонка значение»."""
+    rest, rows, hdr = [], [], None
+    for l in text.split("\n"):
+        s = l.strip()
+        if s.startswith("|"):
+            if re.match(r"^\|[\s\-:|]+\|$", s):
+                continue
+            cells = [c.strip() for c in s.strip("|").split("|")]
+            if hdr is None:
+                hdr = cells
+            elif len(cells) > 2 and len(hdr) == len(cells):
+                rows.append(cells[0] + ": " + " · ".join(f"{h} {v}" for h, v in zip(hdr[1:], cells[1:])))
+            else:
+                rows.append(" — ".join(cells))
+        else:
+            rest.append(l)
+    return "\n".join(rest), rows
+
+
+def pairs_of(block, tables=False):
     """Все пары «оригинал — русский» вкладки (без таблиц, они в сообщении не читаются)."""
     out = []
     for orig, ru in PAIR.findall(block):
-        if "FLSC" in orig[:200] and "|" in orig:
+        rows = []
+        if tables and ("|" in orig or "|" in ru):
+            orig, r1 = table_lines(orig)
+            ru, r2 = table_lines(ru)
+            rows = r1 or r2
+        elif "FLSC" in orig[:200] and "|" in orig:
             orig = flat_table(orig)  # таблицы FLSC воспроизведены вручную: читаем строки как фразы
         if "|" in orig or "|" in ru:
             continue
         orig, ru = clean(orig), clean(ru)
         m = LABEL.match(orig)
         label, body = (m.group(1), orig[m.end():]) if m else ("", orig)
-        if len(body) < 40 or len(ru) < 20:
+        if (len(body) < 40 and not rows) or len(ru) < 20:
             continue
-        out.append({"label": label.strip(), "orig": body.strip(),
+        out.append({"label": label.strip(), "orig": body.strip(), "table": rows,
                     "ru": re.sub(r"^\*Пояснение:\*\s*", "", ru)})
     return out
 
