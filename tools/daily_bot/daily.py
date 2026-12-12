@@ -156,6 +156,15 @@ KA = {
 }
 
 
+DETAIL_EN = json.loads((Path(__file__).resolve().parent / "detail_en.json").read_text(encoding="utf-8")) \
+    if (Path(__file__).resolve().parent / "detail_en.json").exists() else {}
+
+
+def detail_key(d):
+    import hashlib
+    return hashlib.sha1((d["label"] + "|" + d["ru"][:50]).encode()).hexdigest()[:10]
+
+
 def tr_ka(s):
     import re as _re
     for k, v in sorted(KA.items(), key=lambda kv: -len(kv[0])):
@@ -164,38 +173,54 @@ def tr_ka(s):
 
 
 def row_messages(r):
-    """Русская часть: обзор (коротко по трём странам), затем отдельное сообщение по каждой стране с полными формулировками
-    пунктов (если не помещается — несколько сообщений); в конце — одно английское сообщение."""
+    """Сообщения: обзор (RU + EN) и по одному сообщению на страну — пункты нормы по-русски и по-английски
+    (если не помещается — несколько сообщений)."""
     esc = lambda s: html.escape(s, quote=False)
-    names = (("ru", "Россия"), ("ae", "ОАЭ (Дубай)"), ("ge", "Грузия"))
+    names = (("ru", "Россия", "Russia"), ("ae", "ОАЭ (Дубай)", "UAE (Dubai)"), ("ge", "Грузия", "Georgia"))
+    en = r.get("en") or {}
     out = []
-    head = [f"<b>Норма дня · {esc(r['aspect'])}</b>", "", "<b>Коротко по странам</b>"]
-    for k, name in names:
-        head += [f'<b><a href="{r["url"]}#{k}">{name}</a></b>', esc(cut(r["ru"][k], 700)), ""]
-    head += ["Дальше — по каждой стране пункты нормы с формулировками."]
+    head = [f"<b>Норма дня · {esc(r['aspect'])}</b>"]
+    if en:
+        head.append(f"<b>Norm of the day · {esc(en['aspect'])}</b>")
+    head += ["", "<b>Коротко по странам / In short</b>"]
+    for k, name, en_name in names:
+        head += [f'<b><a href="{r["url"]}#{k}">{name} / {en_name}</a></b>', esc(cut(r["ru"][k], 600))]
+        if en:
+            head += ["<i>EN:</i> " + esc(cut(en[k], 600))]
+        head.append("")
+    head += ["Дальше — по каждой стране пункты нормы на русском и английском. / Next: the clauses for each country, in Russian and English."]
     out.append("\n".join(head))
-    for k, name in names:
-        title = f'<b><a href="{r["url"]}#{k}">{name}</a> — {esc(r["aspect"])}</b>'
+    for k, name, en_name in names:
+        title = f'<b><a href="{r["url"]}#{k}">{name} / {en_name}</a> — {esc(r["aspect"])}</b>'
         blocks = []
         for d in (r.get("detail") or {}).get(k) or []:
-            b = f"<i>{esc(d['label'])}</i>\n{esc(cut(d['ru'].lstrip('*').replace('*', ''), 1500))}"
+            ru_part = f"<i>{esc(d['label'])}</i>\n{esc(cut(d['ru'].lstrip('*').replace('*', ''), 1100))}"
             if d.get("table"):
-                b += "\n<b>Таблица</b>\n" + "\n".join(esc(tr_ka(x)) for x in d["table"][:14])
-            blocks.append(b)
+                ru_part += "\n<b>Таблица</b>\n" + "\n".join(esc(tr_ka(x)) for x in d["table"][:14])
+            if d["lang"] == "en":  # оригинал уже английский (ОАЭ)
+                en_part = esc(cut(d["orig"], 1100))
+                if d.get("table"):
+                    en_part += "\n<b>Table</b>\n" + "\n".join(esc(x) for x in d["table"][:14])
+            else:
+                tr = DETAIL_EN.get(detail_key(d))
+                en_part = None
+                if tr:
+                    en_part = esc(tr["en"])
+                    if tr.get("table"):
+                        en_part += "\n<b>Table</b>\n" + "\n".join(esc(x) for x in tr["table"])
+            blocks.append(ru_part + (f"\n<b>— English —</b>\n{en_part}" if en_part else ""))
         if not blocks:
-            blocks = ["Подробной выдержки по этой теме на вкладке страны пока нет — смотрите краткую сводку выше и страницу портала."]
+            blocks = ["Подробной выдержки по этой теме на вкладке страны пока нет — смотрите краткую сводку выше и страницу портала.\n"
+                      "<i>No detailed excerpt on the country tab yet — see the summary above and the portal page.</i>"]
         cur = [title, ""]
         for b in blocks:
             if len("\n".join(cur + [b])) > LIMIT - 300 and len(cur) > 2:
                 out.append("\n".join(cur))
-                cur = [title + " (продолжение)", ""]
+                cur = [title + " (продолжение / continued)", ""]
             cur += [b, ""]
-        cur.append(f'<a href="{r["url"]}#{k}">Открыть вкладку «{name}» на портале</a>')
+        cur.append(f'<a href="{r["url"]}#{k}">Открыть вкладку / Open the tab</a>')
         out.append("\n".join(cur))
-    out[-1] += "\n\nСопоставление — по теме страницы портала; перед использованием сверяйте с первоисточником."
-    en = format_row(r, lang="en")
-    if en:
-        out.append(en)
+    out[-1] += "\n\nСопоставление — по теме страницы портала; перед использованием сверяйте с первоисточником. / Check against the primary source before use."
     return out
 
 
