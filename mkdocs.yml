@@ -306,6 +306,7 @@ nav:
       - "8.1 Стандарты и уровни детальности": bim/standarty.md
       - "8.2 Роль BIM в разрешительном процессе": bim/razresheniya.md
       - "8.3 Обмен заданиями между разделами": bim/obmen-zadaniyami.md
+      - "8.4 Каталог стандарта BIM STANDARD DS": bim/katalog-ds.md
   - Как вести портал: contributing.md
 
 validation:
