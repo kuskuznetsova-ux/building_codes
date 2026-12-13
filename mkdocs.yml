@@ -153,6 +153,7 @@ plugins:
             '7.6.8 Окна и панорамное остекление': '7.6.8 Windows and panoramic glazing'
             '7.6.9 Доступность для маломобильных групп': '7.6.9 Accessibility for persons with reduced mobility'
             '7.6.10 Инсоляция квартир': '7.6.10 Insolation of flats'
+            '7.6.11 Санузел и кухня над жилыми комнатами': '7.6.11 Bathrooms and kitchens above living rooms'
             'Как вести портал': 'How to maintain the portal'
 extra_css:
   - stylesheets/extra.css
@@ -299,6 +300,7 @@ nav:
           - "7.6.8 Окна и панорамное остекление": zhile-do-75/okna-balkony.md
           - "7.6.9 Доступность для маломобильных групп": zhile-do-75/mgn.md
           - "7.6.10 Инсоляция квартир": zhile-do-75/insolyaciya.md
+          - "7.6.11 Санузел и кухня над жилыми комнатами": zhile-do-75/mokrye-zony.md
   - "8. BIM: что требуется по странам":
       - "8. Матрица BIM": bim/index.md
       - "8.1 Стандарты и уровни детальности": bim/standarty.md
