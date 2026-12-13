@@ -301,6 +301,7 @@ nav:
       - "8. Матрица BIM": bim/index.md
       - "8.1 Стандарты и уровни детальности": bim/standarty.md
       - "8.2 Роль BIM в разрешительном процессе": bim/razresheniya.md
+      - "8.3 Обмен заданиями между разделами": bim/obmen-zadaniyami.md
   - Как вести портал: contributing.md
 
 validation:
