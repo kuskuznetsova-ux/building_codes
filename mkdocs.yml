@@ -154,6 +154,26 @@ plugins:
             '7.6.9 Доступность для маломобильных групп': '7.6.9 Accessibility for persons with reduced mobility'
             '7.6.10 Инсоляция квартир': '7.6.10 Insolation of flats'
             '7.6.11 Санузел и кухня над жилыми комнатами': '7.6.11 Bathrooms and kitchens above living rooms'
+            '7.7 Торговые и торгово-развлекательные здания (СП 464)': '7.7 Retail and entertainment buildings (SP 464)'
+            '7.7.1 Область применения и состав ТРК': '7.7.1 Scope and composition'
+            '7.7.2 Высота помещений, входы и тамбуры': '7.7.2 Heights, entrances and vestibules'
+            '7.7.3 Разгрузка и загрузочные помещения': '7.7.3 Unloading and loading areas'
+            '7.7.4 Фуд-корт и предприятия питания': '7.7.4 Food court and catering'
+            '7.7.5 Пожарная безопасность ТРК': '7.7.5 Fire safety'
+            '7.7.6 Уборные и комнаты матери и ребёнка': '7.7.6 Toilets and parent-and-child rooms'
+            '7.8 Производственные и складские здания (СП 56)': '7.8 Production and warehouse buildings (SP 56)'
+            '7.8.1 Область применения и виды зданий': '7.8.1 Scope and building types'
+            '7.8.2 Высота помещений и проездов': '7.8.2 Room and passage heights'
+            '7.8.3 Лифты, тамбуры и выходы на кровлю': '7.8.3 Lifts, vestibules and roof access'
+            '7.8.4 Рабочие места инвалидов и категории А/Б': '7.8.4 Workplaces for disabled people and categories A/B'
+            '7.8.5 Эвакуация: расстояния и ширина выходов': '7.8.5 Evacuation: distances and exit widths'
+            '7.9 Многофункциональные здания и комплексы (СП 160)': '7.9 Multifunctional buildings and complexes (SP 160)'
+            '7.9.1 Область применения и определения': '7.9.1 Scope and definitions'
+            '7.9.2 Состав и обособление компонентов': '7.9.2 Composition and separation of components'
+            '7.9.3 Входы, лифты, эксплуатируемая кровля': '7.9.3 Entrances, lifts, accessible roofs'
+            '7.9.4 Квартиры и гостиничные номера в составе здания': '7.9.4 Flats and hotel rooms within the building'
+            '7.9.5 Пожарные отсеки и эвакуация': '7.9.5 Fire compartments and evacuation'
+            '7.9.6 Что нельзя включать в состав здания': '7.9.6 What may not be included'
             'Как вести портал': 'How to maintain the portal'
 extra_css:
   - stylesheets/extra.css
@@ -301,6 +321,29 @@ nav:
           - "7.6.9 Доступность для маломобильных групп": zhile-do-75/mgn.md
           - "7.6.10 Инсоляция квартир": zhile-do-75/insolyaciya.md
           - "7.6.11 Санузел и кухня над жилыми комнатами": zhile-do-75/mokrye-zony.md
+      - "7.7 Торговые и торгово-развлекательные здания (СП 464)":
+          - torgovye/index.md
+          - "7.7.1 Область применения и состав ТРК": torgovye/oblast.md
+          - "7.7.2 Высота помещений, входы и тамбуры": torgovye/vhody-vysota.md
+          - "7.7.3 Разгрузка и загрузочные помещения": torgovye/razgruzka.md
+          - "7.7.4 Фуд-корт и предприятия питания": torgovye/fud-kort.md
+          - "7.7.5 Пожарная безопасность ТРК": torgovye/pozhar.md
+          - "7.7.6 Уборные и комнаты матери и ребёнка": torgovye/tualety.md
+      - "7.8 Производственные и складские здания (СП 56)":
+          - proizvodstvennye/index.md
+          - "7.8.1 Область применения и виды зданий": proizvodstvennye/oblast.md
+          - "7.8.2 Высота помещений и проездов": proizvodstvennye/vysota.md
+          - "7.8.3 Лифты, тамбуры и выходы на кровлю": proizvodstvennye/lifty-tambury.md
+          - "7.8.4 Рабочие места инвалидов и категории А/Б": proizvodstvennye/invalidy.md
+          - "7.8.5 Эвакуация: расстояния и ширина выходов": proizvodstvennye/evakuaciya.md
+      - "7.9 Многофункциональные здания и комплексы (СП 160)":
+          - mnogofunkcionalnye/index.md
+          - "7.9.1 Область применения и определения": mnogofunkcionalnye/oblast.md
+          - "7.9.2 Состав и обособление компонентов": mnogofunkcionalnye/sostav.md
+          - "7.9.3 Входы, лифты, эксплуатируемая кровля": mnogofunkcionalnye/vhody-lifty.md
+          - "7.9.4 Квартиры и гостиничные номера в составе здания": mnogofunkcionalnye/zhile.md
+          - "7.9.5 Пожарные отсеки и эвакуация": mnogofunkcionalnye/pozhar.md
+          - "7.9.6 Что нельзя включать в состав здания": mnogofunkcionalnye/zapret.md
   - "8. BIM: что требуется по странам":
       - "8. Матрица BIM": bim/index.md
       - "8.1 Стандарты и уровни детальности": bim/standarty.md
