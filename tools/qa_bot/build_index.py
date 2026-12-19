@@ -4,8 +4,8 @@
 import glob, json, os, re, sys
 
 SITE = "https://kuskuznetsova-ux.github.io/building_codes/"
-TABS = {"Россия": "ru", "Сербия": "rs", "ЕС": "eu", "Евросоюз": "eu", "Англия": "uk", "ОАЭ": "ae", "Грузия": "ge", "Индия": "in",
-        "Russia": "ru", "Serbia": "rs", "EU": "eu", "England": "uk", "UAE": "ae", "Georgia": "ge", "India": "in"}
+TABS = {"Россия": "ru", "Сербия": "rs", "ЕС": "eu", "Евросоюз": "eu", "Англия": "uk", "ОАЭ": "ae", "Грузия": "ge", "Индия": "in", "Германия": "de",
+        "Russia": "ru", "Serbia": "rs", "EU": "eu", "England": "uk", "UAE": "ae", "Georgia": "ge", "India": "in", "Germany": "de"}
 MAXLEN = 1400
 
 

@@ -175,6 +175,54 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 2 Abs. 3 (классы 1–3):* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Gebäude werden in folgende Gebäudeklassen eingeteilt: 1. Gebäudeklasse 1: a) freistehende Gebäude mit einer Höhe bis zu 7 m und nicht mehr als zwei Nutzungseinheiten von insgesamt nicht mehr als 400 m² und b) freistehende land- oder forstwirtschaftlich genutzte Gebäude, 2. Gebäudeklasse 2: Gebäude mit einer Höhe bis zu 7 m und nicht mehr als zwei Nutzungseinheiten von insgesamt nicht mehr als 400 m², 3. Gebäudeklasse 3: sonstige Gebäude mit einer Höhe bis zu 7 m,
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Здания делятся на пять классов (Gebäudeklasse, GK). GK 1 — отдельно стоящие здания высотой до 7 м, не более двух единиц использования (Nutzungseinheit) общей площадью до 400 м², а также отдельно стоящие сельскохозяйственные; GK 2 — то же, но не обязательно отдельно стоящие; GK 3 — прочие здания высотой до 7 м.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 2 Abs. 3 (классы 4–5 и способ измерения высоты):* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> 4. Gebäudeklasse 4: Gebäude mit einer Höhe bis zu 13 m und Nutzungseinheiten mit jeweils nicht mehr als 400 m², 5. Gebäudeklasse 5: sonstige Gebäude einschließlich unterirdischer Gebäude. Höhe im Sinne des Satzes 1 ist das Maß der Fußbodenoberkante des höchstgelegenen Geschosses, in dem ein Aufenthaltsraum möglich ist, über der Geländeoberfläche im Mittel.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* GK 4 — здания высотой до 13 м, каждая единица использования не более 400 м²; GK 5 — все остальные, включая подземные. Высота — отметка пола самого высокого этажа, где возможно пребывание людей, над средней отметкой земли (не до карниза и не до кровли).
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 2 Abs. 4 Nr. 1 (высотные здания):* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Sonderbauten sind Anlagen und Räume besonderer Art oder Nutzung, die einen der nachfolgenden Tatbestände erfüllen: 1. Hochhäuser (Gebäude mit einer Höhe nach Absatz 3 Satz 2 von mehr als 22 m),
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Высотное здание (Hochhaus) — выше 22 м, измеренных так же (по полу верхнего этажа с жилыми или рабочими помещениями). Оно относится к «особым зданиям» (Sonderbauten): для них требования определяются в каждом случае отдельно, помимо общих правил MBO.
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>

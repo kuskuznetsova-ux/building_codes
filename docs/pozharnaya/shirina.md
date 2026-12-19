@@ -170,6 +170,41 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 34 Abs. 5:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Die nutzbare Breite der Treppenläufe und Treppenabsätze notwendiger Treppen muss für den größten zu erwartenden Verkehr ausreichen.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* MBO не называет числа: ширина лестниц — «достаточная для наибольшего ожидаемого движения». Числовые значения — в нормах отдельных земель и технических правилах ⏳.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 36 Abs. 2 Satz 1–2:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Notwendige Flure müssen so breit sein, dass sie für den größten zu erwartenden Verkehr ausreichen. In den Fluren ist eine Folge von weniger als drei Stufen unzulässig.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Ширина коридоров — тоже «достаточная»; в коридорах нельзя делать перепады менее чем в три ступени (одна-две ступени запрещены).
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>

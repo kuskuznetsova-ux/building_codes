@@ -186,6 +186,67 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 33 Abs. 1:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Für Nutzungseinheiten mit mindestens einem Aufenthaltsraum wie Wohnungen, Praxen, selbstständige Betriebsstätten müssen in jedem Geschoss mindestens zwei voneinander unabhängige Rettungswege ins Freie vorhanden sein; beide Rettungswege dürfen jedoch innerhalb des Geschosses über denselben notwendigen Flur führen.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Для каждой единицы использования с жилой/рабочей комнатой (квартира, практика, самостоятельное предприятие) на каждом этаже нужны два независимых пути эвакуации наружу. Оба могут проходить через один общий коридор внутри этажа.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 33 Abs. 2:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Für Nutzungseinheiten nach Absatz 1, die nicht zu ebener Erde liegen, muss der erste Rettungsweg über eine notwendige Treppe führen. Der zweite Rettungsweg kann eine weitere notwendige Treppe oder eine mit Rettungsgeräten der Feuerwehr erreichbare Stelle der Nutzungseinheit sein. Ein zweiter Rettungsweg ist nicht erforderlich, wenn die Rettung über einen sicher erreichbaren Treppenraum möglich ist, in den Feuer und Rauch nicht eindringen können (Sicherheitstreppenraum).
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Выше первого этажа первый путь — всегда нормативная лестница. Второй путь — вторая лестница либо место, до которого дотягивается пожарная техника (окно). Второй путь не нужен, если есть «безопасная лестничная клетка» (Sicherheitstreppenraum), куда не проникают огонь и дым.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 33 Abs. 3 Satz 1:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Gebäude, deren zweiter Rettungsweg über Rettungsgeräte der Feuerwehr führt und bei denen die Oberkante der Brüstung von zum Anleitern bestimmten Fenstern oder Stellen mehr als 8 m über der Geländeoberfläche liegt, dürfen nur errichtet werden, wenn die Feuerwehr über die erforderlichen Rettungsgeräte wie Hubrettungsfahrzeuge verfügt.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Если второй путь — через пожарную технику, а подоконник окна выше 8 м над землёй, здание можно строить только при наличии у пожарных подъёмников (автолестниц и т. п.).
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 35 Abs. 1 Satz 1 и 3 Nr. 1:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Jede notwendige Treppe muss zur Sicherstellung der Rettungswege aus den Geschossen ins Freie in einem eigenen, durchgehenden Treppenraum liegen (notwendiger Treppenraum). […] Notwendige Treppen sind ohne eigenen Treppenraum zulässig 1. in Gebäuden der Gebäudeklassen 1 und 2,
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Каждая нормативная лестница — в собственной сквозной лестничной клетке. Без клетки допускается в зданиях GK 1 и 2, а также в случаях по п. 2–3 (два этажа в одной единице до 200 м², наружная лестница).
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>
