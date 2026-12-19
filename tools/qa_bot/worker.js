@@ -1,5 +1,6 @@
 // Бот-отвечальщик «Строительные нормы»: вопрос в Telegram -> поиск по тексту портала -> ответ Claude со ссылками.
-// Cloudflare Worker. Секреты (Settings → Variables): TELEGRAM_BOT_TOKEN, ANTHROPIC_API_KEY, WEBHOOK_SECRET, ALLOWED_CHAT_IDS.
+// Cloudflare Worker. Секреты (Settings → Variables): TELEGRAM_BOT_TOKEN, WEBHOOK_SECRET, ALLOWED_CHAT_IDS; ANTHROPIC_API_KEY — необязателен:
+// без него бот присылает найденные фрагменты портала со ссылками, с ним — отвечает связным текстом.
 const INDEX_URL = "https://kuskuznetsova-ux.github.io/building_codes/qa-index.json";
 const MODEL = "claude-sonnet-5-5";
 const TOP_K = 8;
@@ -102,6 +103,16 @@ export function render(answer, hits) {
   return text.slice(0, 4000);
 }
 
+export function renderFragments(hits, n = 4) {
+  const parts = hits.slice(0, n).map(h => {
+    const body = h.x.length > 600 ? h.x.slice(0, 600).replace(/\s+\S*$/, "") + "…" : h.x;
+    return `• <a href="${h.u}">${esc(h.t)}</a>\n${esc(body)}`;
+  });
+  const text = "<b>Нашёл в портале:</b>\n\n" + parts.join("\n\n") +
+    "\n\n<i>Это фрагменты портала без пересказа; ⏳ означает «не сверено». Перед использованием сверяйте с первоисточником.</i>";
+  return text.slice(0, 4000);
+}
+
 async function tg(env, method, body) {
   return fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
@@ -124,8 +135,8 @@ async function handle(env, msg) {
       await tg(env, "sendMessage", { chat_id: chat, text: "В портале по этому вопросу ничего не нашлось. Попробуйте переформулировать." });
       return;
     }
-    const answer = await ask(env, text, hits);
-    await tg(env, "sendMessage", { chat_id: chat, text: render(answer, hits), parse_mode: "HTML", disable_web_page_preview: true });
+    const out = env.ANTHROPIC_API_KEY ? render(await ask(env, text, hits), hits) : renderFragments(hits);
+    await tg(env, "sendMessage", { chat_id: chat, text: out, parse_mode: "HTML", disable_web_page_preview: true });
   } catch (e) {
     console.log("error", String(e));
     await tg(env, "sendMessage", { chat_id: chat, text: "Не получилось ответить (временная ошибка). Попробуйте ещё раз через минуту." });

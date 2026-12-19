@@ -1,6 +1,7 @@
 name: deploy-qa-bot
 # Выкладывает бота-отвечальщика в Cloudflare Workers и подключает вебхук Telegram.
-# Нужны секреты репозитория: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, QA_BOT_TOKEN, ANTHROPIC_API_KEY, QA_WEBHOOK_SECRET, QA_ALLOWED_CHAT_IDS
+# Нужны секреты репозитория: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, QA_BOT_TOKEN, QA_WEBHOOK_SECRET, QA_ALLOWED_CHAT_IDS
+# Необязательно: ANTHROPIC_API_KEY (с ним бот отвечает связным текстом, без него присылает фрагменты портала)
 on:
   workflow_dispatch:
   push:
@@ -29,14 +30,20 @@ jobs:
           workingDirectory: tools/qa_bot
           secrets: |
             TELEGRAM_BOT_TOKEN
-            ANTHROPIC_API_KEY
             WEBHOOK_SECRET
             ALLOWED_CHAT_IDS
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.QA_BOT_TOKEN }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           WEBHOOK_SECRET: ${{ secrets.QA_WEBHOOK_SECRET }}
           ALLOWED_CHAT_IDS: ${{ secrets.QA_ALLOWED_CHAT_IDS }}
+      - name: Ключ Anthropic (если задан)
+        working-directory: tools/qa_bot
+        env:
+          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$KEY" ]; then printf %s "$KEY" | npx --yes wrangler@3 secret put ANTHROPIC_API_KEY; else echo "Ключа нет — режим фрагментов"; fi
       - name: Подключить вебхук Telegram
         env:
           URL: ${{ steps.d.outputs.deployment-url }}
