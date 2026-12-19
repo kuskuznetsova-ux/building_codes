@@ -167,6 +167,41 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 35 Abs. 2 Satz 1:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Von jeder Stelle eines Aufenthaltsraumes sowie eines Kellergeschosses muss mindestens ein Ausgang in einen notwendigen Treppenraum oder ins Freie in höchstens 35 m Entfernung erreichbar sein.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* От любой точки комнаты (и подвального этажа) до выхода в лестничную клетку или наружу — не более 35 м. Отсчёт идёт от комнаты, а не от двери квартиры: для сравнения с российским пределом от двери квартиры нужна оговорка.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 36 Abs. 3 Satz 2 и 4:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Die Rauchabschnitte sollen nicht länger als 30 m sein. […] Notwendige Flure mit nur einer Fluchtrichtung, die zu einem Sicherheitstreppenraum führen, dürfen nicht länger als 15 m sein.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Коридоры делят дымонепроницаемыми самозакрывающимися дверями на дымовые отсеки длиной не более 30 м. Тупиковый коридор (одно направление эвакуации) к безопасной лестничной клетке — не длиннее 15 м.
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>

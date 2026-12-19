@@ -123,6 +123,28 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 35 Abs. 5:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> In notwendigen Treppenräumen und in Räumen nach Absatz 3 Satz 2 müssen 1. Bekleidungen, Putze, Dämmstoffe, Unterdecken und Einbauten aus nichtbrennbaren Baustoffen bestehen, 2. Wände und Decken aus brennbaren Baustoffen eine Bekleidung aus nichtbrennbaren Baustoffen in ausreichender Dicke haben, 3. Bodenbeläge, ausgenommen Gleitschutzprofile, aus mindestens schwerentflammbaren Baustoffen bestehen.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* В лестничных клетках: облицовка, штукатурка, утеплитель, подвесные потолки и встройки — из негорючих материалов; стены и потолки из горючих материалов закрывают негорючей облицовкой достаточной толщины; полы — не ниже «трудновоспламеняемых» (кроме противоскользящих профилей).
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>

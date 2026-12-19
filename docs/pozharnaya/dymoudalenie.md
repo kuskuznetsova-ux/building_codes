@@ -166,6 +166,28 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 35 Abs. 8:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Notwendige Treppenräume müssen belüftet und zur Unterstützung wirksamer Löscharbeiten entraucht werden können. Sie müssen 1. in jedem oberirdischen Geschoss unmittelbar ins Freie führende Fenster mit einem freien Querschnitt von mindestens 0,50 m² haben, die geöffnet werden können, oder 2. an der obersten Stelle eine Öffnung zur Rauchableitung haben.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Лестничную клетку должно быть можно проветривать и дымоудалять: либо открывающиеся окна наружу с живым сечением не менее 0,50 м² на каждом надземном этаже, либо отверстие для удаления дыма в верхней точке. Дополнительные условия для GK 4–5 и размер отверстия (не менее 1 м²) — в предложениях 3–4 того же пункта, здесь не процитированы ⏳.
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>

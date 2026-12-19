@@ -43,7 +43,7 @@ export function tokens(s) {
 }
 
 const SYN = [["дубае", "оаэ", "uae", "dubai"], ["дубай", "оаэ", "uae", "dubai"], ["эмират", "оаэ", "uae"], ["грузи", "ge", "georgia"],
-  ["росси", "ru", "рф"], ["сербс", "serbia"], ["англи", "uk", "england"], ["инди", "india"]];
+  ["росси", "ru", "рф"], ["сербс", "serbia"], ["англи", "uk", "england"], ["инди", "india"], ["герман", "de", "germany", "mbo", "musterbauordnung"]];
 
 export function search(index, query, k = TOP_K) {
   let extra = "";
@@ -115,9 +115,8 @@ export function renderFragments(hits, n = 4) {
 
 // Страны, которых нет в портале: бот честно говорит об этом и называет основной нормативный документ страны.
 // Названия даны из общих знаний, в портале не проверялись — поэтому в ответе стоит оговорка.
-const PORTAL = "Россия, Сербия, ЕС, Англия, ОАЭ (Дубай), Грузия, Индия";
+const PORTAL = "Россия, Сербия, ЕС, Германия (частично), Англия, ОАЭ (Дубай), Грузия, Индия";
 const OTHER = [
-  [["германи", "germany", "немецк"], "Германия", "Musterbauordnung (MBO) и строительные законы земель (Landesbauordnungen), нормы DIN"],
   [["сша", "usa", "америк", "united states"], "США", "International Building Code (IBC), пожарные — NFPA 101 и International Fire Code (IFC)"],
   [["турци", "turkey", "türkiye"], "Турция", "«Положение о защите зданий от пожара» (Binaların Yangından Korunması Hakkında Yönetmelik) и Turkish Building Earthquake Code"],
   [["франци", "france"], "Франция", "Code de la construction et de l'habitation (CCH)"],
@@ -129,7 +128,7 @@ const OTHER = [
   [["польш", "poland"], "Польша", "Rozporządzenie Ministra Infrastruktury w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytowanie"],
   [["итали", "italy"], "Италия", "NTC 2018 (Norme tecniche per le costruzioni) и противопожарный кодекс (Codice di prevenzione incendi, DM 3.08.2015)"],
 ];
-const PORTAL_STEMS = ["росси", "рф", "russia", "сербс", "serbia", "евросоюз", "европ", "англи", "uk", "england", "оаэ", "эмират", "дубай", "дубае", "uae", "dubai", "грузи", "georgia", "инди", "india"];
+const PORTAL_STEMS = ["росси", "рф", "russia", "сербс", "serbia", "евросоюз", "европ", "германи", "germany", "немецк", "англи", "uk", "england", "оаэ", "эмират", "дубай", "дубае", "uae", "dubai", "грузи", "georgia", "инди", "india"];
 const hasStem = (low, stem) => new RegExp("(^|[^a-zа-яё0-9])" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (stem.length <= 4 ? "($|[^a-zа-яё0-9])" : "")).test(low);
 
 export function unknownCountry(query) {

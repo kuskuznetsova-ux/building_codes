@@ -119,6 +119,54 @@
     </div>
     </div>
 
+=== "Германия"
+
+    !!! note "MBO — типовой закон, а не закон"
+        MBO — образец, который Конференция министров строительства рекомендует землям. Обязательны для проекта строительные законы 16 земель (Landesbauordnung, LBO): они в основном повторяют MBO, но отличаются в деталях. Тексты LBO отдельной земли ⏳ в портале не сверены.
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 29 Abs. 2–3:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Trennwände sind erforderlich 1. zwischen Nutzungseinheiten sowie zwischen Nutzungseinheiten und anders genutzten Räumen, ausgenommen notwendigen Fluren, 2. zum Abschluss von Räumen mit Explosions- oder erhöhter Brandgefahr, 3. zwischen Aufenthaltsräumen und anders genutzten Räumen im Kellergeschoss. […] Trennwände nach Absatz 2 Nrn. 1 und 3 müssen die Feuerwiderstandsfähigkeit der tragenden und aussteifenden Bauteile des Geschosses haben, jedoch mindestens feuerhemmend sein. Trennwände nach Absatz 2 Nr. 2 müssen feuerbeständig sein.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Огнестойкие перегородки нужны между единицами использования (квартирами и др.), вокруг помещений с повышенной пожарной опасностью и в подвале. Огнестойкость — как у несущих конструкций этажа, но не ниже feuerhemmend; для опасных помещений — feuerbeständig. Расшифровка классов в минутах (обычно 30 / 60 / 90 мин) в цитате не приведена ⏳.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 29 Abs. 6:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Die Absätze 1 bis 5 gelten nicht für Wohngebäude der Gebäudeklassen 1 und 2.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* В жилых зданиях GK 1–2 эти требования к перегородкам не применяются.
+
+    </div>
+    </div>
+
+    <div class="pair" markdown>
+    <div class="orig" markdown>
+
+    *de · MBO, § 31 Abs. 1:* <small class="actual">сверено 19.12.26 с MBO (издание ноябрь 2002, изм. от 25.09.2020; официальный PDF Конференции министров строительства; на сайте возможны более поздние изменения — не сверены)</small> Decken müssen als tragende und raumabschließende Bauteile zwischen Geschossen im Brandfall ausreichend lang standsicher und widerstandsfähig gegen die Brandausbreitung sein. Sie müssen 1. in Gebäuden der Gebäudeklasse 5 feuerbeständig, 2. in Gebäuden der Gebäudeklasse 4 hochfeuerhemmend, 3. in Gebäuden der Gebäudeklassen 2 und 3 feuerhemmend sein.
+
+    </div>
+    <div class="ru" markdown>
+
+    *Перевод и пояснение:* Перекрытия между этажами: GK 5 — feuerbeständig, GK 4 — hochfeuerhemmend, GK 2–3 — feuerhemmend (три ступени огнестойкости по возрастанию: feuerhemmend → hochfeuerhemmend → feuerbeständig). Время в минутах в цитате не приведено ⏳.
+
+    </div>
+    </div>
+
+    **Источники**
+
+    - [Musterbauordnung (MBO), издание ноябрь 2002, изм. 25.09.2020 — Bauministerkonferenz](https://bauministerkonferenz.de/Dokumente/42323530.pdf)
+
 === "Англия"
 
     <div class="pair" markdown>
