@@ -6,6 +6,7 @@
 - `worker.js` — Cloudflare Worker (вебхук Telegram).
 - `test_qa.mjs` — проверка поиска.
 - Выкладка: workflow `deploy-qa-bot` (кнопка Run workflow), секреты репозитория:
-  `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `QA_BOT_TOKEN` (токен бота), `ANTHROPIC_API_KEY`,
+  `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `QA_BOT_TOKEN` (токен бота),
   `QA_WEBHOOK_SECRET` (любая случайная строка), `QA_ALLOWED_CHAT_IDS` (id чата, через запятую).
+  Необязательно: `ANTHROPIC_API_KEY` — с ним бот отвечает связным текстом, без него присылает найденные фрагменты портала со ссылками.
 - Отдельный бот для вопросов лучше завести у @BotFather (токен ежедневного бота — только отправка).
