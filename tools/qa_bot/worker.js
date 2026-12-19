@@ -113,6 +113,35 @@ export function renderFragments(hits, n = 4) {
   return text.slice(0, 4000);
 }
 
+// Страны, которых нет в портале: бот честно говорит об этом и называет основной нормативный документ страны.
+// Названия даны из общих знаний, в портале не проверялись — поэтому в ответе стоит оговорка.
+const PORTAL = "Россия, Сербия, ЕС, Англия, ОАЭ (Дубай), Грузия, Индия";
+const OTHER = [
+  [["германи", "germany", "немецк"], "Германия", "Musterbauordnung (MBO) и строительные законы земель (Landesbauordnungen), нормы DIN"],
+  [["сша", "usa", "америк", "united states"], "США", "International Building Code (IBC), пожарные — NFPA 101 и International Fire Code (IFC)"],
+  [["турци", "turkey", "türkiye"], "Турция", "«Положение о защите зданий от пожара» (Binaların Yangından Korunması Hakkında Yönetmelik) и Turkish Building Earthquake Code"],
+  [["франци", "france"], "Франция", "Code de la construction et de l'habitation (CCH)"],
+  [["канад", "canada"], "Канада", "National Building Code of Canada (NBC) и National Fire Code"],
+  [["австрали", "australia"], "Австралия", "National Construction Code (NCC)"],
+  [["китай", "china"], "Китай", "серия национальных стандартов GB, в том числе GB 50016 (пожарная безопасность зданий)"],
+  [["казахстан", "kazakh"], "Казахстан", "строительные нормы СН РК и своды правил СП РК"],
+  [["беларус", "belarus", "белорус"], "Беларусь", "технические нормативные правовые акты: СН и ТКП"],
+  [["польш", "poland"], "Польша", "Rozporządzenie Ministra Infrastruktury w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytowanie"],
+  [["итали", "italy"], "Италия", "NTC 2018 (Norme tecniche per le costruzioni) и противопожарный кодекс (Codice di prevenzione incendi, DM 3.08.2015)"],
+];
+const PORTAL_STEMS = ["росси", "рф", "russia", "сербс", "serbia", "евросоюз", "европ", "англи", "uk", "england", "оаэ", "эмират", "дубай", "дубае", "uae", "dubai", "грузи", "georgia", "инди", "india"];
+const hasStem = (low, stem) => new RegExp("(^|[^a-zа-яё0-9])" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (stem.length <= 4 ? "($|[^a-zа-яё0-9])" : "")).test(low);
+
+export function unknownCountry(query) {
+  const low = query.toLowerCase();
+  if (PORTAL_STEMS.some(st => hasStem(low, st))) return null;
+  const hit = OTHER.find(([stems]) => stems.some(st => hasStem(low, st)));
+  if (!hit) return null;
+  return `В портале нет данных по стране «${hit[1]}». Сейчас в портале: ${PORTAL}.\n\n` +
+    `Основной документ, с которого обычно начинают: ${hit[2]}.\n` +
+    `<i>Это подсказка из общих знаний, в портале она не проверялась: сверьте название и актуальную редакцию по официальному источнику.</i>`;
+}
+
 async function tg(env, method, body) {
   return fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
@@ -129,6 +158,11 @@ async function handle(env, msg) {
   }
   await tg(env, "sendChatAction", { chat_id: chat, action: "typing" });
   try {
+    const unk = unknownCountry(text);
+    if (unk) {
+      await tg(env, "sendMessage", { chat_id: chat, text: unk, parse_mode: "HTML", disable_web_page_preview: true });
+      return;
+    }
     const index = await loadIndex();
     const hits = search(index, text);
     if (!hits.length) {
